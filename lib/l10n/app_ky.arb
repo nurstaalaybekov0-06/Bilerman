@@ -1,0 +1,948 @@
+{
+  "@@locale": "ky",
+  "appTitle": "Билерман",
+  "splashTagline": "Билим — боз үйүңдүн негизи",
+  "welcomeTitle": "Кош келиңиз!",
+  "welcomeSubtitle": "Бүгүн эмнени үйрөнөбүз?",
+  "nameLabel": "Атыңыз",
+  "avatarLabel": "Аватар тандаңыз",
+  "languageLabel": "Тил / Язык",
+  "langKy": "Кыргызча",
+  "langRu": "Русский",
+  "start": "Баштоо",
+  "back": "Артка",
+  "greeting": "Салам, {name}!",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "greetingSubtitle": "Бүгүн үйрөнөбүз",
+  "balanceSemantics": "Баланс: {n} чүкө",
+  "chukoLabel": "Чүкө",
+  "@balanceSemantics": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "yurtCardTitle": "Боз үйүң",
+  "gameUnavailable": "Оюн убактылуу жеткиликсиз",
+  "ok": "Макул",
+  "gameTuugandar": "Туугандар",
+  "gameTuugandarSubtitle": "Туугандык терминдер",
+  "gameJylkychy": "Жылкычы",
+  "gameJylkychySubtitle": "Жылкынын түстөрү",
+  "gameMalchy": "Малчы",
+  "gameMalchySubtitle": "Малдын жаш курагы",
+  "gameChechen": "Чечен",
+  "gameChechenSubtitle": "Макал жана табышмак",
+  "gameDastorkon": "Дасторкон",
+  "gameDastorkonSubtitle": "Устукан салты",
+  "levelN": "{n}-деңгээл",
+  "@levelN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hint": "Кеңеш",
+  "hintSemantics": "Кеңеш, баасы {price} упай",
+  "@hintSemantics": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "hintUsed": "Жардам колдонулду",
+  "streak": "Катар {n}",
+  "@streak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "multiplier": "×{value}",
+  "@multiplier": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "correctTitle": "Туура!",
+  "wrongTitle": "Туура эмес",
+  "timeoutTitle": "Убакыт бүттү",
+  "correctAnswer": "Туура жооп: {answer}",
+  "@correctAnswer": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "treeYou": "Сен",
+  "treeWho": "Ким?",
+  "newPart": "Жаңы бөлүк: {part}!",
+  "@newPart": {
+    "placeholders": {
+      "part": {
+        "type": "String"
+      }
+    }
+  },
+  "toHome": "Башкы бетке",
+  "playAgain": "Дагы бир жолу",
+  "tabHome": "Башкы бет",
+  "tabProfile": "Профиль",
+  "partKerege": "Кереге",
+  "partKeregeDesc": "Кереге",
+  "partUuk": "Уук",
+  "partUukDesc": "Уук",
+  "partEshik": "Эшик",
+  "partEshikDesc": "Эшик",
+  "partTuurduk": "Туурдук",
+  "partTuurdukDesc": "Туурдук",
+  "partChiy": "Чий",
+  "partChiyDesc": "Чий",
+  "partTunduk": "Түндүк",
+  "partTundukDesc": "Түндүк",
+  "settingsTitle": "Жөндөөлөр",
+  "soundTitle": "Үн",
+  "hapticsTitle": "Дирилдөө",
+  "simpleGraphicsTitle": "Жөнөкөй графика",
+  "simpleGraphicsSubtitle": "Оюндагы ашыкча анимациялар өчөт.",
+  "resetTitle": "Прогрессти тазалоо",
+  "resetSubtitle": "Деңгээлдер, боз үй, каталар жана упайлар тазаланат.",
+  "resetConfirmTitle": "Прогрессти тазалайсызбы?",
+  "resetConfirmBody": "Бардык деңгээлдер, боз үйдүн бөлүктөрү, каталар жана упайлар нөлгө түшөт.",
+  "resetConfirm": "Ооба, тазалоо",
+  "resetDone": "Прогресс тазаланды",
+  "cancel": "Жок, калтыруу",
+  "save": "Сактоо",
+  "exitRoundTitle": "Раунддан чыгасызбы?",
+  "exitRoundBody": "Алынган упайлар жана төлөнгөн жардамдар сакталат. Деңгээлдин бонусу берилбейт.",
+  "exitRound": "Чыгуу",
+  "stay": "Калуу",
+  "avatarHorse": "Жылкы",
+  "avatarSheep": "Кой",
+  "avatarYurt": "Боз үй",
+  "avatarBowl": "Чыны",
+  "avatarStar": "Жылдыз",
+  "loading": "Жүктөлүүдө…",
+  "levelNoContent": "Мазмун жетишсиз",
+  "modeMakal": "Макал",
+  "modeTabyshmak": "Табышмак",
+  "saveFailed": "Жооп сакталган жок. Телефондо орун бар экенин текшериңиз.",
+  "loadFailed": "Колдонмонун файлдары бузулган. Колдонмону кайра орнотуңуз.",
+  "dishBonus": "Табак толук туура: +{n}",
+  "@dishBonus": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dishFailed": "Коноктор капа болушту — табак өтпөй калды.",
+  "horseNotPlaced": "Үлгүрбөдүң",
+  "dailyTitle": "Күн тапшырмасы",
+  "dailyDone": "Бүгүнкү тапшырма аткарылды. Эртең кел!",
+  "examTitle": "Финал",
+  "examNoContent": "Сынакка 3-деңгээлдин тапшырмалары жетишсиз",
+  "continueRun": "Улантуу",
+  "personMale": "Эркек киши",
+  "personFemale": "Аял киши",
+  "findHint": "Тууганды бас, анан «Текшерүү»",
+  "roleMale": "Сен — уул",
+  "roleFemale": "Сен — кыз",
+  "checkButton": "Текшерүү",
+  "buildTreeHint": "Терминдерди даракка сүйрөп кой же басып кой",
+  "catchFirst": "Адегенде басып карма",
+  "guestArrived": "Конок келди: {name}",
+  "@guestArrived": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "perfPrompt": "Оюн жай иштеп жатат. Жөнөкөй графиканы күйгүзөсүңбү?",
+  "@perfPrompt": {
+    "description": "Предложение упрощённой графики при низкой частоте кадров (ТЗ 4.9)"
+  },
+  "perfPromptAction": "Күйгүзүү",
+  "@perfPromptAction": {
+    "description": "Предложение упрощённой графики при низкой частоте кадров (ТЗ 4.9)"
+  },
+  "findPrompt": "Даракта «{term}» кайсы?",
+  "@findPrompt": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "welcomeNote": "Каттоо талап кылынбайт. Профиль ушул түзмөктө сакталат.",
+  "nameError": "Атыңызды жазыңыз",
+  "avatarTitle": "Аватар",
+  "gamesHeader": "Оюндар · {n} оюн",
+  "@gamesHeader": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "levelsProgress": "Деңгээлдер: {passed}/{total}",
+  "@levelsProgress": {
+    "placeholders": {
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "partsOf": "{n} / {total} бөлүк",
+  "@partsOf": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "partsCollected": "{n} / {total} бөлүк чогулду",
+  "@partsCollected": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "yurtNoteEmpty": "Алгачкы бөлүккө жол ач!",
+  "yurtNoteEach": "Ар бир оюн — жаңы бөлүк",
+  "yurtNoteFinal": "Түндүк — финал үчүн гана",
+  "yurtNoteComplete": "Боз үйүң чогулду!",
+  "tabProgress": "Прогресс",
+  "tabSettings": "Жөндөөлөр",
+  "seriesCount": "{n} катары",
+  "@seriesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "hintReasonLow": "{price} упай керек",
+  "@hintReasonLow": {
+    "placeholders": {
+      "price": {
+        "type": "int"
+      }
+    }
+  },
+  "hintReasonLimit": "{limit}/{limit} · Чекке жетти",
+  "@hintReasonLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "hintReasonOption": "Бир туура эмес жооп алынды",
+  "hintSelectFirst": "Адегенде танда",
+  "hintsForbidden": "Жардам жок",
+  "chooseAnswer": "Жоопту тандаңыз",
+  "repeatProgress": "Кайталоо · {done}/{total} жардамсыз",
+  "@repeatProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "progressRepeat": "{i}/{n} · Кайталоо",
+  "@progressRepeat": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "progressCount": "{i}/{n}",
+  "@progressCount": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "timerSemantics": "Калды {n} секунд",
+  "@timerSemantics": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "secondsShort": "{n} с",
+  "@secondsShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "speedBonusOpen": "Тез +{n}",
+  "@speedBonusOpen": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "speedBonusClosed": "+{n} жок",
+  "@speedBonusClosed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "correctShort": "Туура",
+  "wrongShort": "Туура эмес",
+  "answerRemoved": "Алынды",
+  "expertNote": "Үлгү · эксперт текшерет",
+  "expertNoteSentence": "Үлгү — эксперт текшерет.",
+  "gainAnswer": "Жооп +{n}",
+  "@gainAnswer": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "gainSpeed": "тез +{n}",
+  "@gainSpeed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "streakReset": "Комбо нөлгө түштү",
+  "nextButton": "Кийинки",
+  "roleTitle": "Раунддагы ролуң",
+  "roleGirl": "Кыз",
+  "roleBoy": "Уул",
+  "roleSelected": "Тандалды",
+  "roleChoose": "Танда",
+  "firstPassBonus": "Биринчи өтүү: +{a} / +{b} / +{c}",
+  "@firstPassBonus": {
+    "placeholders": {
+      "a": {
+        "type": "int"
+      },
+      "b": {
+        "type": "int"
+      },
+      "c": {
+        "type": "int"
+      }
+    }
+  },
+  "passPreviousLevel": "Адегенде мурунку деңгээлди өт",
+  "modeRoundInfo": "{n} тапшырма · {need}/{n}",
+  "@modeRoundInfo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "levelButtonSemantics": "{n}-деңгээл, {state}",
+  "@levelButtonSemantics": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "levelStatePassed": "өтүлдү",
+  "levelStateOpen": "ачык",
+  "levelStateLocked": "жабык",
+  "profileTitle": "Профиль",
+  "profileMotto": "Билимге бир кадам",
+  "editProfile": "Профилди өзгөртүү",
+  "profileLocal": "Профиль ушул түзмөктө гана. Каттоо талап кылынбайт.",
+  "progressTitle": "Прогресс",
+  "partStatusEarned": "Алынды",
+  "partStatusWaiting": "Күтүүдө",
+  "partStatusFinal": "Финал",
+  "gamesResultsTitle": "Оюндар жана жыйынтыктар",
+  "reviewMistakes": "Каталарды кайталоо",
+  "mistakesScreenTitle": "Кайталоо",
+  "mistakesIntro": "Бир суроону жардамсыз эки жолу туура чечсеңиз, ал тизмеден чыгат.",
+  "repeatChip": "Кайталоо",
+  "mistakesFooter": "Бир раундда эң көп {n} суроо кайталанат.",
+  "@mistakesFooter": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "startReview": "Кайталоону баштоо",
+  "mistakeRemoved": "{term} тизмеден чыкты",
+  "@mistakeRemoved": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "mistakeRemovedNote": "{n}/{n} · Жардамсыз эки туура жооп",
+  "@mistakeRemovedNote": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "mistakesEmptyTitle": "Каталар жок!",
+  "mistakesEmptyBody": "Үйрөнө бериңиз. Каталар болсо, алар бул жерде көрүнөт.",
+  "toGames": "Оюндарга",
+  "rewardTitle": "Сыйлык",
+  "newPartTitle": "Жаңы бөлүк!",
+  "rewardAllLevels": "Үч деңгээл өтүлдү",
+  "graphicsTitle": "Графика",
+  "graphicsOfferTitle": "Оюнду жылмакай кылалы",
+  "graphicsOfferBody": "Ашыкча анимацияларды өчүрөбүз. Тапшырмалар, түстөр жана жардамдар калат.",
+  "graphicsOfferNote": "Каалаган убакта жөндөөлөрдөн өзгөртсө болот.",
+  "graphicsEnable": "Күйгүзүү",
+  "graphicsNotNow": "Азырынча эмес",
+  "graphicsEnabled": "Күйгүзүлдү",
+  "backToGames": "Оюндарга кайтуу",
+  "contentErrorTitle": "Оюн убактылуу жеткиликсиз",
+  "contentErrorBody": "Башка оюндар иштеп жатат. Каалаганыңызды тандаңыз.",
+  "otherGames": "Башка оюндар",
+  "resultsTitle": "Жыйынтык",
+  "levelPassedTitle": "Деңгээлден өттүңүз!",
+  "levelFailedTitle": "Дагы бир аракет!",
+  "correctOfThreshold": "{c}/{n} туура · Чек: {need}/{n}",
+  "@correctOfThreshold": {
+    "placeholders": {
+      "c": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      },
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "rowAnswers": "Жооптор үчүн",
+  "rowLevelBonus": "Деңгээлдин бонусу",
+  "rowBalance": "Баланс",
+  "rowHints": "Жардамга",
+  "nextLevelOpened": "Кийинки деңгээл ачылды.",
+  "needCorrect": "Өтүү үчүн {need} туура жооп керек.",
+  "@needCorrect": {
+    "placeholders": {
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "mistakesCard": "Каталар",
+  "mistakesReturn": "Кийинки раунддарда кайталанат.",
+  "noMistakesShort": "Ката жок",
+  "bonusAlreadyTaken": "Бонус мурда алынган. Кайра берилбейт.",
+  "modeFamilyTree": "Квиз",
+  "modeFamilyReverse": "Тууганды тап",
+  "modeFamilyBuild": "Даракты чогулт",
+  "modeHerdQuiz": "Квиз",
+  "modeHerdGrow": "Жаныбарды өстүр",
+  "modeHerdScale": "Жаш шкаласы",
+  "modeSpeechMakal": "Макал",
+  "modeSpeechRiddle": "Табышмак",
+  "modeSpeechAssemble": "Макалды чогулт",
+  "modeSpeechLines": "Саптуу табышмак",
+  "modeHorseSingle": "Бирден",
+  "modeHorseHerd": "Табун",
+  "modeHorseCatch": "Жылкыны карма",
+  "modeTableSingle": "Бирден",
+  "modeTableDish": "Бүтүн табак",
+  "modeTableGuest": "Жаңы конок",
+  "dailyHomeSubtitle": "{n} суроо · {n}/{n} үчүн +{reward}",
+  "@dailyHomeSubtitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "reward": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyDoneToday": "Бүгүн аткарылды",
+  "finalOpenSubtitle": "{n} суроо · L3 · чек {pass}/{n}",
+  "@finalOpenSubtitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "pass": {
+        "type": "int"
+      }
+    }
+  },
+  "finalLockedSubtitle": "{total} бөлүк чогулт · {n}/{total}",
+  "@finalLockedSubtitle": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rewardFinalNote": "Финал: {pass}/{n} кем эмес",
+  "@rewardFinalNote": {
+    "placeholders": {
+      "pass": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "rowPieces": "Бөлүктөр үчүн",
+  "rowPerfectDishes": "Идеалдуу табак",
+  "treeYouRu": "ты",
+  "treeWhoRu": "Кто?",
+  "modeMakalRu": "Пословица",
+  "modeTabyshmakRu": "Загадка",
+  "riddleLineN": "{n}-сап",
+  "@riddleLineN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "riddleLineLater": "{n}-сап · күт",
+  "@riddleLineLater": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "riddleLinesNote": "Ар {n} с сайын жаңы сап",
+  "@riddleLinesNote": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "pointsShort": "{n} упай",
+  "@pointsShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "malchyQuestion": "Бул кандай аталат?",
+  "horseReturned": "Кайтып келди · айып жок",
+  "penRemoved": "Кора алынды",
+  "dragHintHorseShort": "Жылкыны бас, анан кораны бас",
+  "catchTitle": "Адегенде жылкыны карма",
+  "horseTitle": "Туура кораны танда",
+  "penSemantics": "Кора {term} · {ru}",
+  "@penSemantics": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      },
+      "ru": {
+        "type": "String"
+      }
+    }
+  },
+  "horseSemantics": "Жылкы {n}. Танда, анан кора.",
+  "@horseSemantics": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "herdCounts": "Табун {h}/{hn} · Жылкы {i}/{n}",
+  "@herdCounts": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "hn": {
+        "type": "int"
+      },
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "penStatusHere": "Бул жерге",
+  "penStatusRemoved": "Жабык",
+  "penStatusAccepted": "Кирди",
+  "penStatusRejected": "Кирбеди",
+  "penStatusCorrect": "Туура кора",
+  "correctPen": "Туура кора: {name}",
+  "@correctPen": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "gainPoints": "+{n} упай",
+  "@gainPoints": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "herdSummary": "Табун {i}/{n}",
+  "@herdSummary": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "pieceReturned": "Кайтып келди · айып жок",
+  "recipientRemoved": "Бир тууган алынды",
+  "dragHintTableShort": "Устуканды бас, анан тууганды бас",
+  "guestNew": "Жаңы: {name}",
+  "@guestNew": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "guestComing": "Конок келет",
+  "dishCount": "Табак {i}/{n}",
+  "@dishCount": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "confirmShort": "Ырастоо",
+  "pieceSemantics": "Устукан {n} · {name}",
+  "@pieceSemantics": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tableAnswer": "Туура жооп: {piece} · {who}",
+  "@tableAnswer": {
+    "placeholders": {
+      "piece": {
+        "type": "String"
+      },
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "dishFailedStatus": "Табак өтпөдү · Урмат 0",
+  "dishPerfectStatus": "Идеалдуу · +{bonus} · Урмат {respect}",
+  "@dishPerfectStatus": {
+    "placeholders": {
+      "bonus": {
+        "type": "int"
+      },
+      "respect": {
+        "type": "int"
+      }
+    }
+  },
+  "dishPlainStatus": "Табак үчүн +0 · Урмат {respect}",
+  "@dishPlainStatus": {
+    "placeholders": {
+      "respect": {
+        "type": "int"
+      }
+    }
+  },
+  "dishSummaryTitleN": "Табак {i}/{n} · {ok}/{total}",
+  "@dishSummaryTitleN": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      },
+      "ok": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pieceNotGiven": "Табак өтпөдү *",
+  "nextDish": "Кийинки табак",
+  "respectN": "Урмат {n}",
+  "@respectN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "waitingGuest": "Күтөбүз",
+  "guestNewShort": "Жаңы конок",
+  "guestWaitShort": "Күтөбүз",
+  "tableCentre": "Тарат",
+  "reassign": "Кайра тарат",
+  "exampleMark": "Үлгү *",
+  "assembleScalePrompt": "Жаш боюнча иретте",
+  "assembleScaleNote": "Кичинеден чоңго",
+  "assembleProverbPrompt": "Макалды чогулт",
+  "assembleInstruction": "Плашка  /  орун, же сүйрө",
+  "assembleInstructionCompact": "Танда, анан орун. Үлгү *",
+  "assembleSlot": "Орун {n} · {label}",
+  "@assembleSlot": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "proverbSpeedNote": "+{points} <{seconds} с",
+  "@proverbSpeedNote": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "gainPointsSpeed": "+{n} упай · тез +{speed}",
+  "@gainPointsSpeed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "speed": {
+        "type": "int"
+      }
+    }
+  },
+  "stepTitleDaily": "Бүгүн",
+  "stepTitleExam": "Финал",
+  "stepSubtitle": "{game} · L{level}",
+  "@stepSubtitle": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "practicePrefix": "Машыгуу",
+  "dailyGamesOne": "{n} оюн · ар биринен 1 суроо",
+  "@dailyGamesOne": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyStreakDays": "{n} күн катары",
+  "@dailyStreakDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyRewardRule": "{n}/{n} үчүн +{reward} · күнүнө 1 жолу",
+  "@dailyRewardRule": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "reward": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyLocalDate": "Жергиликтүү дата: {date}",
+  "@dailyLocalDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyFirstRound": "Биринчи раунд: жооптор үчүн упай",
+  "dailyPracticeRule": "Кайталоо: упайсыз машыгуу",
+  "dailyRewardHint": "{n}/{n} кылсаң, сыйлык аласың",
+  "@dailyRewardHint": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyRewardTaken": "Сыйлык алынды",
+  "dailyStreakSaved": "{n} күн катары · упай сакталды",
+  "@dailyStreakSaved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyStreakPractice": "{n} күн катары · машыгуу",
+  "@dailyStreakPractice": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatButton": "Кайталоо",
+  "scoreThreshold": "{c}/{n} · Чек {need}/{n}",
+  "@scoreThreshold": {
+    "placeholders": {
+      "c": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      },
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "rowBonus": "Бонус",
+  "noMistakesPraise": "Мыкты иш!",
+  "examLanding": "{n} суроо · L{level} · жардам жок",
+  "@examLanding": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "examLockedTitle": "{n} бөлүк чогулт",
+  "@examLockedTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "examLockedBody": "Бардык {games} оюндан {levels} деңгээлди өт.",
+  "@examLockedBody": {
+    "placeholders": {
+      "games": {
+        "type": "int"
+      },
+      "levels": {
+        "type": "int"
+      }
+    }
+  },
+  "examOpenTitle": "Түндүккө жол ачык",
+  "examOpenThreshold": "Өтүү чеги: {pass}/{n}",
+  "@examOpenThreshold": {
+    "placeholders": {
+      "pass": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "examStart": "Финалды баштоо",
+  "examPassedTitle": "Сынактан өттүңүз!",
+  "examFailedTitle": "Дагы бир аракет!",
+  "newPartLine": "Жаңы бөлүк: {part}",
+  "@newPartLine": {
+    "placeholders": {
+      "part": {
+        "type": "String"
+      }
+    }
+  },
+  "seeReward": "Сыйлыкты көр"
+}

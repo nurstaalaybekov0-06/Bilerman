@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "tg-001",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-maternal",
+      "target": "tayake",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Чоң ата",
+        "Ага",
+        "Таяке",
+        "Небере"
+      ],
+      "correct": 2,
+      "explanation_ky": "Апаңдын агасы же иниси — таяке.",
+      "explanation_ru": "Брат мамы — таяке (дядя по матери).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-002",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-maternal",
+      "target": "taeje",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Чоң ата",
+        "Уул",
+        "Кыз",
+        "Таеже"
+      ],
+      "correct": 3,
+      "explanation_ky": "Апаңдын эжеси же сиңдиси — таеже.",
+      "explanation_ru": "Сестра мамы — таеже (тётя по матери).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-003",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-maternal",
+      "target": "tayata",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Таене",
+        "Таяке",
+        "Таята",
+        "Ини"
+      ],
+      "correct": 2,
+      "explanation_ky": "Апаңдын атасы — таята.",
+      "explanation_ru": "Отец мамы — таята.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-004",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-maternal",
+      "target": "taene",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Чоң эне",
+        "Таене",
+        "Чоң ата",
+        "Сиңди"
+      ],
+      "correct": 1,
+      "explanation_ky": "Апаңдын апасы — таене.",
+      "explanation_ru": "Мать мамы — таене.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-005",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-maternal",
+      "target": "bolo",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Бөлө",
+        "Таене",
+        "Таяке",
+        "Чоң эне"
+      ],
+      "correct": 0,
+      "explanation_ky": "Апаң менен таежеңдин балдары бири-бирине бөлө.",
+      "explanation_ru": "Дети двух сестёр друг другу — бөлө.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-006",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-paternal",
+      "target": "chong_ata",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Таята",
+        "Чоң ата",
+        "Ини",
+        "Бөлө"
+      ],
+      "correct": 1,
+      "explanation_ky": "Атаңдын атасы — чоң ата.",
+      "explanation_ru": "Отец папы — чоң ата.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-007",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-paternal",
+      "target": "chong_ene",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Ини",
+        "Эже",
+        "Чоң эне",
+        "Сиңди"
+      ],
+      "correct": 2,
+      "explanation_ky": "Атаңдын апасы — чоң эне.",
+      "explanation_ru": "Мать папы — чоң эне.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-008",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-siblings-m",
+      "target": "aga",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден улуу.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) старше тебя.",
+      "options": [
+        "Жээн",
+        "Небере",
+        "Ага",
+        "Ини"
+      ],
+      "correct": 2,
+      "explanation_ky": "Сенден улуу бир тууган эркек — ага.",
+      "explanation_ru": "Старший родной брат — ага.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-009",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-siblings-m",
+      "target": "eje",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден улуу.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) старше тебя.",
+      "options": [
+        "Жээн",
+        "Уул",
+        "Эже",
+        "Таята"
+      ],
+      "correct": 2,
+      "explanation_ky": "Сенден улуу бир тууган кыз — эже.",
+      "explanation_ru": "Старшая родная сестра — эже.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-010",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-siblings-m",
+      "target": "ini",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден кичүү.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) младше тебя.",
+      "options": [
+        "Ини",
+        "Таяке",
+        "Уул",
+        "Эже"
+      ],
+      "correct": 0,
+      "explanation_ky": "Сенден кичүү бир тууган эркек — ини.",
+      "explanation_ru": "Младший родной брат — ини.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-011",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-siblings-m",
+      "target": "karyndash",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден кичүү.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) младше тебя.",
+      "options": [
+        "Таята",
+        "Карындаш",
+        "Уул",
+        "Эже"
+      ],
+      "correct": 1,
+      "explanation_ky": "Эркек кишинин өзүнөн кичүү бир тууганы (кыз) — карындаш.",
+      "explanation_ru": "Младшая сестра мужчины — карындаш.",
+      "review": "needs_expert",
+      "perspective": "male"
+    },
+    {
+      "id": "tg-012",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-siblings-f",
+      "target": "singdi",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден кичүү.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) младше тебя.",
+      "options": [
+        "Бөлө",
+        "Таеже",
+        "Сиңди",
+        "Таене"
+      ],
+      "correct": 2,
+      "explanation_ky": "Кыз кишинин өзүнөн кичүү бир тууганы (кыз) — сиңди.",
+      "explanation_ru": "Младшая сестра женщины — сиңди.",
+      "review": "needs_expert",
+      "perspective": "female"
+    },
+    {
+      "id": "tg-013",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-siblings-f",
+      "target": "eje",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден улуу.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) старше тебя.",
+      "options": [
+        "Чоң эне",
+        "Эже",
+        "Кыз",
+        "Сиңди"
+      ],
+      "correct": 1,
+      "explanation_ky": "Сенден улуу бир тууган кыз — эже.",
+      "explanation_ru": "Старшая родная сестра — эже.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-014",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-siblings-m",
+      "target": "jeen",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Бөлө",
+        "Чоң эне",
+        "Карындаш",
+        "Жээн"
+      ],
+      "correct": 3,
+      "explanation_ky": "Эжеңдин баласы — жээн.",
+      "explanation_ru": "Ребёнок сестры — жээн.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-015",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-children-m",
+      "target": "uul",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Уул",
+        "Небере",
+        "Сиңди",
+        "Эже"
+      ],
+      "correct": 0,
+      "explanation_ky": "Өз балаң (эркек) — уул.",
+      "explanation_ru": "Твой ребёнок-мальчик — уул (сын).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-016",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-children-m",
+      "target": "kyz",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Чоң ата",
+        "Ини",
+        "Кыз",
+        "Эже"
+      ],
+      "correct": 2,
+      "explanation_ky": "Өз балаң (кыз) — кыз.",
+      "explanation_ru": "Твой ребёнок-девочка — кыз (дочь).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-017",
+      "game": "tuugandar",
+      "level": 1,
+      "tree": "tree-children-m",
+      "target": "nebere",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Бөлө",
+        "Таяке",
+        "Небере",
+        "Эже"
+      ],
+      "correct": 2,
+      "explanation_ky": "Уулуңдун баласы — небере.",
+      "explanation_ru": "Ребёнок сына — небере (внук).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-018",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-siblings-m",
+      "target": "aga_wife",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Кайни",
+        "Кайын эже",
+        "Жеңе",
+        "Балдыз"
+      ],
+      "correct": 2,
+      "explanation_ky": "Агаңдын аялы — жеңе.",
+      "explanation_ru": "Жена старшего брата — жеңе.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-019",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-siblings-m",
+      "target": "eje_husband",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Күйөө бала",
+        "Балдыз",
+        "Жезде",
+        "Кайни"
+      ],
+      "correct": 2,
+      "explanation_ky": "Эжеңдин күйөөсү — жезде.",
+      "explanation_ru": "Муж старшей сестры — жезде.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-020",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-siblings-m",
+      "target": "ini_wife",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Кайын ата",
+        "Келин",
+        "Кайын ага",
+        "Балдыз"
+      ],
+      "correct": 1,
+      "explanation_ky": "Иниңдин аялы — келин.",
+      "explanation_ru": "Жена младшего брата — келин.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-021",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-children-m",
+      "target": "kelin",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Күйөө бала",
+        "Кайын эне",
+        "Келин",
+        "Балдыз"
+      ],
+      "correct": 2,
+      "explanation_ky": "Уулуңдун аялы — келин.",
+      "explanation_ru": "Жена сына — келин (невестка).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-022",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-children-f",
+      "target": "kuyoo_bala",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Бажа",
+        "Күйөө бала",
+        "Келин",
+        "Кайни"
+      ],
+      "correct": 1,
+      "explanation_ky": "Кызыңдын күйөөсү — күйөө бала.",
+      "explanation_ru": "Муж дочери — күйөө бала (зять).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-023",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-wife-family",
+      "target": "kayyn_ata",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Балдыз",
+        "Кайын эже",
+        "Кайын ата",
+        "Кайын ага"
+      ],
+      "correct": 2,
+      "explanation_ky": "Аялыңдын атасы — кайын ата.",
+      "explanation_ru": "Отец жены — кайын ата (тесть).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-024",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-wife-family",
+      "target": "kayyn_ene",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Күйөө бала",
+        "Кайын эже",
+        "Жеңе",
+        "Кайын эне"
+      ],
+      "correct": 3,
+      "explanation_ky": "Аялыңдын апасы — кайын эне.",
+      "explanation_ru": "Мать жены — кайын эне (тёща).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-025",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-wife-family",
+      "target": "kayyn_aga",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден улуу.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) старше тебя.",
+      "options": [
+        "Балдыз",
+        "Бажа",
+        "Кайын ага",
+        "Келин"
+      ],
+      "correct": 2,
+      "explanation_ky": "Аялыңдын агасы — кайын ага.",
+      "explanation_ru": "Старший брат жены — кайын ага.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-026",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-wife-family",
+      "target": "kayyn_eje",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден улуу.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) старше тебя.",
+      "options": [
+        "Кайын эже",
+        "Бажа",
+        "Жезде",
+        "Балдыз"
+      ],
+      "correct": 0,
+      "explanation_ky": "Аялыңдын эжеси — кайын эже.",
+      "explanation_ru": "Старшая сестра жены — кайын эже.",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-027",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-wife-family",
+      "target": "baldyz",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден кичүү.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) младше тебя.",
+      "options": [
+        "Абысын",
+        "Кайын ата",
+        "Балдыз",
+        "Кайни"
+      ],
+      "correct": 2,
+      "explanation_ky": "Аялыңдын сиңдиси — балдыз.",
+      "explanation_ru": "Младшая сестра жены — балдыз.",
+      "review": "needs_expert",
+      "perspective": "male"
+    },
+    {
+      "id": "tg-028",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-wife-family",
+      "target": "baja",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Кайын эне",
+        "Абысын",
+        "Күйөө бала",
+        "Бажа"
+      ],
+      "correct": 3,
+      "explanation_ky": "Аялыңдын эжесинин күйөөсү — бажа.",
+      "explanation_ru": "Муж сестры жены — бажа (свояк).",
+      "review": "needs_expert",
+      "perspective": "male"
+    },
+    {
+      "id": "tg-029",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-husband-family",
+      "target": "kayyn_ata",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Кайын ата",
+        "Күйөө бала",
+        "Кайни",
+        "Жезде"
+      ],
+      "correct": 0,
+      "explanation_ky": "Күйөөңдүн атасы — кайын ата.",
+      "explanation_ru": "Отец мужа — кайын ата (свёкор).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-030",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-husband-family",
+      "target": "kayyn_ene",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Келин",
+        "Кайын эне",
+        "Кайын ага",
+        "Балдыз"
+      ],
+      "correct": 1,
+      "explanation_ky": "Күйөөңдүн апасы — кайын эне.",
+      "explanation_ru": "Мать мужа — кайын эне (свекровь).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-031",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-husband-family",
+      "target": "kayni",
+      "prompt_ky": "Белгиленген адам сага ким болот? Ал сенден кичүү.",
+      "prompt_ru": "Кем тебе приходится выделенный человек? Он(а) младше тебя.",
+      "options": [
+        "Кайын эне",
+        "Кайын ата",
+        "Кайни",
+        "Келин"
+      ],
+      "correct": 2,
+      "explanation_ky": "Күйөөңдүн иниси — кайни.",
+      "explanation_ru": "Младший брат мужа — кайни.",
+      "review": "needs_expert",
+      "perspective": "female"
+    },
+    {
+      "id": "tg-032",
+      "game": "tuugandar",
+      "level": 2,
+      "tree": "tree-husband-family",
+      "target": "abysyn",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Балдыз",
+        "Келин",
+        "Бажа",
+        "Абысын"
+      ],
+      "correct": 3,
+      "explanation_ky": "Күйөөңдүн агасынын аялы — абысын.",
+      "explanation_ru": "Жена брата мужа — абысын.",
+      "review": "needs_expert",
+      "perspective": "female"
+    },
+    {
+      "id": "tg-033",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-m",
+      "target": "kuda",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Кайын ата",
+        "Бажа",
+        "Куда",
+        "Кайын эне"
+      ],
+      "correct": 2,
+      "explanation_ky": "Келиниңдин атасы — куда.",
+      "explanation_ru": "Отец невестки — куда (сват).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-034",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-m",
+      "target": "kudagyy",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Бажа",
+        "Кайын эне",
+        "Жезде",
+        "Кудагый"
+      ],
+      "correct": 3,
+      "explanation_ky": "Келиниңдин апасы — кудагый.",
+      "explanation_ru": "Мать невестки — кудагый (сватья).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-035",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-f",
+      "target": "kuda",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Жезде",
+        "Куда",
+        "Кайын ата",
+        "Кайын эне"
+      ],
+      "correct": 1,
+      "explanation_ky": "Күйөө балаңдын атасы — куда.",
+      "explanation_ru": "Отец зятя — куда (сват).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-036",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-f",
+      "target": "kudagyy",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Куда",
+        "Кудагый",
+        "Бажа",
+        "Кайын эне"
+      ],
+      "correct": 1,
+      "explanation_ky": "Күйөө балаңдын апасы — кудагый.",
+      "explanation_ru": "Мать зятя — кудагый (сватья).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-037",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-m2",
+      "target": "kuda",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Куда",
+        "Кудагый",
+        "Кайын ата",
+        "Бажа"
+      ],
+      "correct": 0,
+      "explanation_ky": "Күйөө балаңдын атасы — куда.",
+      "explanation_ru": "Отец зятя — куда (сват).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-038",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-m2",
+      "target": "kudagyy",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Бажа",
+        "Куда",
+        "Кудагый",
+        "Кайын ата"
+      ],
+      "correct": 2,
+      "explanation_ky": "Күйөө балаңдын апасы — кудагый.",
+      "explanation_ru": "Мать зятя — кудагый (сватья).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-039",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-f2",
+      "target": "kuda",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Жезде",
+        "Бажа",
+        "Кудагый",
+        "Куда"
+      ],
+      "correct": 3,
+      "explanation_ky": "Келиниңдин атасы — куда.",
+      "explanation_ru": "Отец невестки — куда (сват).",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tg-040",
+      "game": "tuugandar",
+      "level": 3,
+      "tree": "tree-children-f2",
+      "target": "kudagyy",
+      "prompt_ky": "Белгиленген адам сага ким болот?",
+      "prompt_ru": "Кем тебе приходится выделенный человек?",
+      "options": [
+        "Бажа",
+        "Кудагый",
+        "Кайын эне",
+        "Кайын ата"
+      ],
+      "correct": 1,
+      "explanation_ky": "Келиниңдин апасы — кудагый.",
+      "explanation_ru": "Мать невестки — кудагый (сватья).",
+      "review": "needs_expert"
+    }
+  ]
+}

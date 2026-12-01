@@ -1,0 +1,1236 @@
+{
+ "colors": {
+  "brand": "#C8102E",
+  "brandPressed": "#9F0D25",
+  "gold": "#F2B705",
+  "sky": "#1B7F8C",
+  "felt": "#FBF6EC",
+  "sand": "#EFE4D0",
+  "ink": "#3B2A20",
+  "muted": "#6C5B4A",
+  "white": "#FFFFFF",
+  "border": "#CDBFA9",
+  "disabled": "#E5DDCF",
+  "success": "#276B35",
+  "successSoft": "#EAF4E8",
+  "error": "#A93712",
+  "errorSoft": "#FFF0E7",
+  "skySoft": "#E6F3F4",
+  "goldSoft": "#FFF1C5",
+  "family": "#9C2344",
+  "horse": "#386B45",
+  "herd": "#9A6017",
+  "speech": "#176B78",
+  "table": "#A64722"
+ },
+ "spacing": {
+  "4": 4,
+  "8": 8,
+  "12": 12,
+  "16": 16,
+  "24": 24,
+  "32": 32,
+  "48": 48
+ },
+ "radii": {
+  "answer": 16,
+  "card": 24,
+  "chip": 999
+ },
+ "typography": {
+  "display": [
+   28,
+   36,
+   "Bold"
+  ],
+  "heading": [
+   24,
+   32,
+   "Bold"
+  ],
+  "section": [
+   20,
+   28,
+   "SemiBold"
+  ],
+  "question": [
+   20,
+   28,
+   "SemiBold"
+  ],
+  "body": [
+   16,
+   24,
+   "Regular"
+  ],
+  "button": [
+   16,
+   24,
+   "SemiBold"
+  ],
+  "secondary": [
+   14,
+   20,
+   "Regular"
+  ],
+  "caption": [
+   12,
+   18,
+   "Regular"
+  ]
+ },
+ "icons": {
+  "home": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 11 12 3l9 8v10h-6v-7H9v7H3Z\"/></g></svg>",
+  "family": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M2 21v-3a6 6 0 0 1 12 0v3m2-7a5 5 0 0 1 6 5v2\"/></g></svg>",
+  "cup": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 3h10v7a5 5 0 0 1-10 0Zm10 2h4v3a4 4 0 0 1-4 4M7 5H3v3a4 4 0 0 0 4 4m5 3v5m-5 1h10\"/></g></svg>",
+  "bulb": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 16v-2a6 6 0 1 1 8 0v2Zm1 3h6m-5 3h4M12 1v1M2 7l2 1m18-1-2 1\"/></g></svg>",
+  "timer": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"14\" r=\"8\"/><path d=\"M9 2h6m-3 0v4m0 8 3-4m4-5 2-2\"/></g></svg>",
+  "bolt": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m14 2-9 12h6l-1 8 9-12h-6Z\"/></g></svg>",
+  "check": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m5 12 4 4L19 6\"/></g></svg>",
+  "cross": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 6 12 12M18 6 6 18\"/></g></svg>",
+  "lock": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"10\" width=\"14\" height=\"11\" rx=\"3\"/><path d=\"M8 10V6a4 4 0 0 1 8 0v4m-4 4v3\"/></g></svg>",
+  "settings": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m10 2 4 0 .7 3 2.3 1 2.6-1.5 2 3.5-2 2v4l2 2-2 3.5-2.6-1.5-2.3 1-.7 3h-4l-.7-3-2.3-1-2.6 1.5-2-3.5 2-2v-4l-2-2 2-3.5L7 6l2.3-1Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></g></svg>",
+  "profile": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M4 22v-3a8 8 0 0 1 16 0v3\"/></g></svg>",
+  "chart": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 3v18h17M8 17v-6m5 6V7m5 10v-4\"/></g></svg>",
+  "sound": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9h4l5-5v16l-5-5H3Zm13-2a7 7 0 0 1 0 10m3-13a11 11 0 0 1 0 16\"/></g></svg>",
+  "back": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m15 4-8 8 8 8\"/></g></svg>",
+  "repeat": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 9a8 8 0 0 0-14-3L3 9m0-6v6h6m-5 6a8 8 0 0 0 14 3l3-3m0 6v-6h-6\"/></g></svg>",
+  "star": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z\" fill=\"#F2B705\" stroke=\"#3B2A20\" stroke-width=\"1.2\"/></svg>",
+  "tea": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><path d=\"M3 9h18l-3 9H6Z\" fill=\"#1B7F8C\"/><path d=\"M5 12h14m-9-7Q8 3 10 1m4 4q-2-2 0-4\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.5\"/></svg>",
+  "horse": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 21v-7L3 9l3-5 4 1 3-3 1 7 6 5v7m-5 0v-6m-7-2h8M5 7h1\"/></g></svg>",
+  "sheep": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 7a4 4 0 0 1 7-3 4 4 0 0 1 5 6 5 5 0 0 1-4 7H6a4 4 0 0 1-2-7 3 3 0 0 1 2-3Zm3 10v5m7-5v5\"/><circle cx=\"5\" cy=\"12\" r=\"3\"/></g></svg>",
+  "yurt": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 20V11l9-8 9 8v9ZM3 11h18m-12 9v-7h6v7M8 11l4-8 4 8\"/></g></svg>"
+ },
+ "logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" viewBox=\"0 0 96 96\"><circle cx=\"48\" cy=\"48\" r=\"42\" fill=\"#C8102E\"/><g fill=\"none\" stroke=\"#FBF6EC\" stroke-width=\"5\"><circle cx=\"48\" cy=\"48\" r=\"28\"/><path d=\"M26 30q22 24 44 0M23 42q25 24 50 0M31 24q24 24 0 48M43 21q24 27 0 54\"/></g></svg>",
+ "ornament": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"384\" height=\"40\" viewBox=\"0 0 384 40\"><g transform=\"translate(0,0)\"><g fill=\"none\" stroke=\"#1B7F8C\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M32 30V12C32 0 12 1 12 14c0 10 14 12 14 1M32 30V12C32 0 52 1 52 14c0 10-14 12-14 1M9 32h46\"/></g></g><g transform=\"translate(64,0)\"><g fill=\"none\" stroke=\"#1B7F8C\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M32 30V12C32 0 12 1 12 14c0 10 14 12 14 1M32 30V12C32 0 52 1 52 14c0 10-14 12-14 1M9 32h46\"/></g></g><g transform=\"translate(128,0)\"><g fill=\"none\" stroke=\"#1B7F8C\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M32 30V12C32 0 12 1 12 14c0 10 14 12 14 1M32 30V12C32 0 52 1 52 14c0 10-14 12-14 1M9 32h46\"/></g></g><g transform=\"translate(192,0)\"><g fill=\"none\" stroke=\"#1B7F8C\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M32 30V12C32 0 12 1 12 14c0 10 14 12 14 1M32 30V12C32 0 52 1 52 14c0 10-14 12-14 1M9 32h46\"/></g></g><g transform=\"translate(256,0)\"><g fill=\"none\" stroke=\"#1B7F8C\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M32 30V12C32 0 12 1 12 14c0 10 14 12 14 1M32 30V12C32 0 52 1 52 14c0 10-14 12-14 1M9 32h46\"/></g></g><g transform=\"translate(320,0)\"><g fill=\"none\" stroke=\"#1B7F8C\" stroke-width=\"3.5\" stroke-linecap=\"round\"><path d=\"M32 30V12C32 0 12 1 12 14c0 10 14 12 14 1M32 30V12C32 0 52 1 52 14c0 10-14 12-14 1M9 32h46\"/></g></g></svg>",
+ "horses": {
+  "Кер": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"56\" cy=\"84\" rx=\"43\" ry=\"5\" fill=\"#EFE4D0\"/><path d=\"M20 48q18-12 49 0l9-22 17-10 10 9-6 21-15 5-6 23H30Z\" fill=\"#8C603B\"/><path d=\"M30 63v21m15-18v18m22-18 8 18m1-52q0-19 9-19m-65 33Q5 62 11 72\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"m89 18 1-9 6 8\" fill=\"#8C603B\"/><circle cx=\"99\" cy=\"27\" r=\"2\" fill=\"#3B2A20\"/></svg>",
+  "Чабдар": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"56\" cy=\"84\" rx=\"43\" ry=\"5\" fill=\"#EFE4D0\"/><path d=\"M20 48q18-12 49 0l9-22 17-10 10 9-6 21-15 5-6 23H30Z\" fill=\"#C7894A\"/><path d=\"M30 63v21m15-18v18m22-18 8 18m1-52q0-19 9-19m-65 33Q5 62 11 72\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"m89 18 1-9 6 8\" fill=\"#C7894A\"/><circle cx=\"99\" cy=\"27\" r=\"2\" fill=\"#3B2A20\"/></svg>",
+  "Күрөң": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"56\" cy=\"84\" rx=\"43\" ry=\"5\" fill=\"#EFE4D0\"/><path d=\"M20 48q18-12 49 0l9-22 17-10 10 9-6 21-15 5-6 23H30Z\" fill=\"#5E3B2B\"/><path d=\"M30 63v21m15-18v18m22-18 8 18m1-52q0-19 9-19m-65 33Q5 62 11 72\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"m89 18 1-9 6 8\" fill=\"#5E3B2B\"/><circle cx=\"99\" cy=\"27\" r=\"2\" fill=\"#3B2A20\"/></svg>",
+  "Тору": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"56\" cy=\"84\" rx=\"43\" ry=\"5\" fill=\"#EFE4D0\"/><path d=\"M20 48q18-12 49 0l9-22 17-10 10 9-6 21-15 5-6 23H30Z\" fill=\"#A05232\"/><path d=\"M30 63v21m15-18v18m22-18 8 18m1-52q0-19 9-19m-65 33Q5 62 11 72\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"m89 18 1-9 6 8\" fill=\"#A05232\"/><circle cx=\"99\" cy=\"27\" r=\"2\" fill=\"#3B2A20\"/></svg>",
+  "Боз": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"56\" cy=\"84\" rx=\"43\" ry=\"5\" fill=\"#EFE4D0\"/><path d=\"M20 48q18-12 49 0l9-22 17-10 10 9-6 21-15 5-6 23H30Z\" fill=\"#ADB5B1\"/><path d=\"M30 63v21m15-18v18m22-18 8 18m1-52q0-19 9-19m-65 33Q5 62 11 72\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"m89 18 1-9 6 8\" fill=\"#ADB5B1\"/><circle cx=\"99\" cy=\"27\" r=\"2\" fill=\"#3B2A20\"/></svg>",
+  "Чаар": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"56\" cy=\"84\" rx=\"43\" ry=\"5\" fill=\"#EFE4D0\"/><path d=\"M20 48q18-12 49 0l9-22 17-10 10 9-6 21-15 5-6 23H30Z\" fill=\"#887C6E\"/><path d=\"M30 63v21m15-18v18m22-18 8 18m1-52q0-19 9-19m-65 33Q5 62 11 72\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"m89 18 1-9 6 8\" fill=\"#887C6E\"/><circle cx=\"99\" cy=\"27\" r=\"2\" fill=\"#3B2A20\"/><g fill=\"#FBF6EC\"><circle cx=\"42\" cy=\"55\" r=\"5\"/><circle cx=\"61\" cy=\"58\" r=\"7\"/><circle cx=\"80\" cy=\"37\" r=\"4\"/></g></svg>"
+ },
+ "yurt": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"180\" height=\"148\" viewBox=\"0 0 180 148\"><ellipse cx=\"90\" cy=\"135\" rx=\"80\" ry=\"8\" fill=\"#EFE4D0\"/><path d=\"M19 66 90 20l71 46v65H19Z\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"3\"/><path d=\"m19 66 71-46 71 46Z\" fill=\"#FFF1C5\"/><path d=\"M19 66h142M62 131V82h56v49M71 21q19-8 38 0\" fill=\"none\" stroke=\"#C8102E\" stroke-width=\"5\"/><path d=\"M27 81h26m-26 12h26m-26 12h26m74-24h26m-26 12h26m-26 12h26\" stroke=\"#1B7F8C\" stroke-width=\"4\"/></svg>",
+ "parts": {
+  "Кереге": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 4 20 21M3 12l9 9M11 3l10 10M21 4 4 21m17-9-9 9M13 3 3 13\"/></g></svg>",
+  "Уук": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 21 6 8l6-5 6 5 3 13M8 20l2-13m6 13L14 7\"/></g></svg>",
+  "Эшик": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 22V3h14v19M12 3v19m-3-9h1m4 0h1\"/></g></svg>",
+  "Туурдук": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 5h18v16H3ZM3 9h18M7 5v16m10-16v16\"/></g></svg>",
+  "Чий": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\"><g fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 3v18m4-18v18m4-18v18m4-18v18m4-18v18M2 8h20M2 16h20\"/></g></svg>",
+  "Түндүк": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" viewBox=\"0 0 96 96\"><circle cx=\"48\" cy=\"48\" r=\"42\" fill=\"#C8102E\"/><g fill=\"none\" stroke=\"#FBF6EC\" stroke-width=\"5\"><circle cx=\"48\" cy=\"48\" r=\"28\"/><path d=\"M26 30q22 24 44 0M23 42q25 24 50 0M31 24q24 24 0 48M43 21q24 27 0 54\"/></g></svg>"
+ },
+ "people": {
+  "Чоң ата": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#1B7F8C\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"m19 26 9-22 12 6 12-6 9 22Z\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"1.5\"/><path d=\"M40 10v16\" stroke=\"#3B2A20\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"M30 44q5-6 10-1 5-5 10 1\" fill=\"none\" stroke=\"#FBF6EC\" stroke-width=\"4\"/><path d=\"m27 39 3 1m20-1 3-1\" stroke=\"#71604F\" stroke-width=\"1\"/></svg>",
+  "Чоң эне": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#C8102E\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"M18 51V26q0-22 22-22t22 22v29l-9-4-2-25q-12-12-23 0l-2 24Z\" fill=\"#FFFFFF\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><path d=\"m27 39 3 1m20-1 3-1\" stroke=\"#71604F\" stroke-width=\"1\"/></svg>",
+  "Ата": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#386B45\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"m19 26 9-22 12 6 12-6 9 22Z\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"1.5\"/><path d=\"M40 10v16\" stroke=\"#3B2A20\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+  "Эне": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#F2B705\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"M18 51V26q0-22 22-22t22 22v29l-9-4-2-25q-12-12-23 0l-2 24Z\" fill=\"#FFF1C5\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+  "Таяке": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#A93712\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"m19 26 9-22 12 6 12-6 9 22Z\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"1.5\"/><path d=\"M40 10v16\" stroke=\"#3B2A20\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+  "Күйөө бала": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#176B78\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"m19 26 9-22 12 6 12-6 9 22Z\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"1.5\"/><path d=\"M40 10v16\" stroke=\"#3B2A20\" stroke-width=\"2\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+  "Келин": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#9C2344\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"M18 51V26q0-22 22-22t22 22v29l-9-4-2-25q-12-12-23 0l-2 24Z\" fill=\"#FFF1C5\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+  "Бала": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><circle cx=\"40\" cy=\"40\" r=\"39\" fill=\"#EFE4D0\"/><path d=\"M12 80V62q28-26 56 0v18\" fill=\"#9A6017\"/><ellipse cx=\"40\" cy=\"36\" rx=\"18\" ry=\"23\" fill=\"#EAC09B\"/><path d=\"M22 26q0-18 18-15l7-4 10 18-12-5-8 7Z\" fill=\"#3B2A20\"/><circle cx=\"34\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><circle cx=\"46\" cy=\"36\" r=\"1.8\" fill=\"#3B2A20\"/><path d=\"M35 46q5 4 10 0\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>"
+ },
+ "peopleLabels": [
+  [
+   "Чоң ата",
+   "дедушка",
+   "elderM"
+  ],
+  [
+   "Чоң эне",
+   "бабушка",
+   "elderF"
+  ],
+  [
+   "Ата",
+   "отец",
+   "father"
+  ],
+  [
+   "Эне",
+   "мать",
+   "mother"
+  ],
+  [
+   "Таяке",
+   "дядя по матери",
+   "uncle"
+  ],
+  [
+   "Күйөө бала",
+   "зять",
+   "groom"
+  ],
+  [
+   "Келин",
+   "невестка",
+   "bride"
+  ],
+  [
+   "Бала",
+   "ребёнок",
+   "child"
+  ]
+ ],
+ "meat": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"84\" height=\"80\" viewBox=\"0 0 84 80\"><ellipse cx=\"42\" cy=\"54\" rx=\"38\" ry=\"22\" fill=\"#FFF1C5\"/><path d=\"M21 40q-4-15 12-20 15-4 22 6l-12 23-18 2Z\" fill=\"#D3A76D\"/><path d=\"m40 34 20-18m-3-5q10-6 13 2t-8 9\" fill=\"none\" stroke=\"#FBF6EC\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>",
+ "animals": {
+  "Кой": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"59\" cy=\"54\" rx=\"40\" ry=\"24\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"2\"/><ellipse cx=\"22\" cy=\"42\" rx=\"16\" ry=\"21\" fill=\"#D3A76D\"/><path d=\"M21 37q-9-14-14 0m19-4q10-13 14 2\" stroke=\"#9A6017\" fill=\"none\" stroke-width=\"5\"/><circle cx=\"17\" cy=\"40\" r=\"2\" fill=\"#3B2A20\"/><path d=\"M40 73v13m35-13v13\" stroke=\"#3B2A20\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+  "Эчки": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"59\" cy=\"54\" rx=\"40\" ry=\"24\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"2\"/><ellipse cx=\"22\" cy=\"42\" rx=\"16\" ry=\"21\" fill=\"#D3A76D\"/><path d=\"M12 28 8 8m14 20 4-22\" stroke=\"#3B2A20\" stroke-width=\"4\"/><circle cx=\"17\" cy=\"40\" r=\"2\" fill=\"#3B2A20\"/><path d=\"M40 73v13m35-13v13\" stroke=\"#3B2A20\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+  "Уй": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"59\" cy=\"54\" rx=\"40\" ry=\"24\" fill=\"#FFFFFF\" stroke=\"#3B2A20\" stroke-width=\"2\"/><ellipse cx=\"22\" cy=\"42\" rx=\"16\" ry=\"21\" fill=\"#D3A76D\"/><path d=\"M12 27Q0 15 5 11m21 16q15-15 12-18\" fill=\"none\" stroke=\"#9A6017\" stroke-width=\"5\"/><path d=\"M58 37q23 0 18 24H54Z\" fill=\"#3B2A20\"/><circle cx=\"17\" cy=\"40\" r=\"2\" fill=\"#3B2A20\"/><path d=\"M40 73v13m35-13v13\" stroke=\"#3B2A20\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+  "Жылкы": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><ellipse cx=\"56\" cy=\"84\" rx=\"43\" ry=\"5\" fill=\"#EFE4D0\"/><path d=\"M20 48q18-12 49 0l9-22 17-10 10 9-6 21-15 5-6 23H30Z\" fill=\"#A46C36\"/><path d=\"M30 63v21m15-18v18m22-18 8 18m1-52q0-19 9-19m-65 33Q5 62 11 72\" fill=\"none\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"m89 18 1-9 6 8\" fill=\"#A46C36\"/><circle cx=\"99\" cy=\"27\" r=\"2\" fill=\"#3B2A20\"/></svg>",
+  "Төө": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"120\" height=\"96\" viewBox=\"0 0 120 96\"><path d=\"M20 58V43q4-25 18-6 7-28 23-4l8 8 6-22h12v45H20Z\" fill=\"#B78C56\"/><path d=\"M27 61v25m33-25v25m18-25v25\" stroke=\"#3B2A20\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+ },
+ "families": [
+  {
+   "name": "Button",
+   "kind": "button",
+   "states": [
+    {
+     "state": "Primary",
+     "ky": "Баштоо",
+     "ru": "Начать"
+    },
+    {
+     "state": "Secondary",
+     "ky": "Дагы бир жолу",
+     "ru": "Ещё раз"
+    },
+    {
+     "state": "Disabled",
+     "ky": "Азырынча жабык",
+     "ru": "Пока закрыто"
+    },
+    {
+     "state": "Pressed",
+     "ky": "Кийинки",
+     "ru": "Дальше"
+    }
+   ],
+   "w": 328,
+   "h": 56,
+   "note": "Основная, вторичная, неактивная, нажата. Высота 56, цель ≥48. Длинный русский текст переносится, высота растёт."
+  },
+  {
+   "name": "AnswerOption",
+   "kind": "answer",
+   "states": [
+    {
+     "state": "Default",
+     "ky": "Тай",
+     "ru": "годовалый жеребёнок"
+    },
+    {
+     "state": "Pressed",
+     "ky": "Кунан",
+     "ru": "двухлетний конь"
+    },
+    {
+     "state": "Correct",
+     "ky": "Кунан · Туура",
+     "ru": "Кунан · Верно"
+    },
+    {
+     "state": "Incorrect",
+     "ky": "Кулун · Туура эмес",
+     "ru": "Кулун · Неверно"
+    },
+    {
+     "state": "HintDimmed",
+     "ky": "Дөнөн · Алынды",
+     "ru": "Дөнөн · Убран"
+    },
+    {
+     "state": "Unavailable",
+     "ky": "Тай · Жеткиликсиз",
+     "ru": "Тай · Недоступен"
+    }
+   ],
+   "w": 328,
+   "h": 72,
+   "note": "Термин 18, перевод 14. Все состояния различаются подписью и иконкой; исключённый ответ не принимает выбор."
+  },
+  {
+   "name": "GameCard",
+   "kind": "game",
+   "states": [
+    {
+     "state": "Туугандар",
+     "ky": "Туугандар",
+     "ru": "Термины родства",
+     "icon": "family",
+     "accent": "family",
+     "progress": 1
+    },
+    {
+     "state": "Жылкычы",
+     "ky": "Жылкычы",
+     "ru": "Масти лошадей",
+     "icon": "horse",
+     "accent": "horse",
+     "progress": 2
+    },
+    {
+     "state": "Малчы",
+     "ky": "Малчы",
+     "ru": "Скот по возрасту",
+     "icon": "sheep",
+     "accent": "herd",
+     "progress": 0
+    },
+    {
+     "state": "Чечен",
+     "ky": "Чечен",
+     "ru": "Пословицы и загадки",
+     "icon": "tea",
+     "accent": "speech",
+     "progress": 1
+    },
+    {
+     "state": "Дасторкон",
+     "ky": "Дасторкон",
+     "ru": "Традиция устукана",
+     "icon": "tea",
+     "accent": "table",
+     "progress": 0
+    }
+   ],
+   "w": 328,
+   "h": 104,
+   "note": "Пять игровых акцентов; 3 сегмента уровня. Карточка игры → нажатие открытого уровня = 2 нажатия. Прогресс 0–3 меняет сегменты.",
+   "progressProperty": true
+  },
+  {
+   "name": "LevelCard",
+   "kind": "level",
+   "states": [
+    {
+     "state": "Open",
+     "ky": "1-деңгээл · Баштоо",
+     "ru": "Уровень 1 · Начать"
+    },
+    {
+     "state": "Locked",
+     "ky": "2-деңгээл · Жабык",
+     "ru": "Уровень 2 · Закрыт"
+    },
+    {
+     "state": "Passed",
+     "ky": "3-деңгээл · Өтүлдү",
+     "ru": "Уровень 3 · Пройден"
+    }
+   ],
+   "w": 328,
+   "h": 112,
+   "note": "Открытая карточка запускает игру сразу. Бонусы 50 / 100 / 150 один раз. Лучший результат показан в подписи."
+  },
+  {
+   "name": "TopBar",
+   "kind": "topbar",
+   "states": [
+    {
+     "state": "Quiz",
+     "ky": "Чечен · 1-деңгээл",
+     "ru": "Чечен · Уровень 1"
+    },
+    {
+     "state": "Drag",
+     "ky": "Жылкычы · 3-деңгээл",
+     "ru": "Жылкычы · Уровень 3"
+    }
+   ],
+   "w": 328,
+   "h": 104,
+   "note": "Два ряда при длинных заголовках. Назад 48×48; баланс, цена 20 и счётчик подсказок видны всегда. Подсказка вне игрового поля."
+  },
+  {
+   "name": "HintButton",
+   "kind": "hint",
+   "states": [
+    {
+     "state": "Available",
+     "ky": "Жардам · 20",
+     "ru": "Подсказка · 20"
+    },
+    {
+     "state": "Insufficient",
+     "ky": "Упай жетпейт · 20",
+     "ru": "Мало очков · 20"
+    },
+    {
+     "state": "Used",
+     "ky": "Колдонулду · 20",
+     "ru": "Использована · 20"
+    },
+    {
+     "state": "Limit",
+     "ky": "Чек: 3/3 · 20",
+     "ru": "Лимит: 3/3 · 20"
+    },
+    {
+     "state": "SelectObject",
+     "ky": "Адегенде танда · 20",
+     "ru": "Сначала выбери · 20"
+    }
+   ],
+   "w": 168,
+   "h": 64,
+   "note": "Одна подсказка на вопрос, три на раунд; −20. При нехватке баланса нет списания. В Табуне и Всё блюдо сначала выбрать объект."
+  },
+  {
+   "name": "ScoreChip",
+   "kind": "score",
+   "states": [
+    {
+     "state": "Balance",
+     "ky": "240 упай",
+     "ru": "240 очков"
+    },
+    {
+     "state": "Gain",
+     "ky": "250 · +10",
+     "ru": "250 · +10"
+    },
+    {
+     "state": "Spend",
+     "ky": "230 · −20",
+     "ru": "230 · −20"
+    }
+   ],
+   "w": 168,
+   "h": 48,
+   "note": "Единый баланс. После ответа с подсказкой +10, серия не растёт; счётчик баланса не становится отрицательным."
+  },
+  {
+   "name": "ComboBadge",
+   "kind": "combo",
+   "states": [
+    {
+     "state": "None",
+     "ky": "Серия 0 · ×1",
+     "ru": "Серия 0 · ×1"
+    },
+    {
+     "state": "Three",
+     "ky": "Серия 3 · ×1,5",
+     "ru": "Серия 3 · ×1,5"
+    },
+    {
+     "state": "Five",
+     "ky": "Серия 5 · ×2",
+     "ru": "Серия 5 · ×2"
+    },
+    {
+     "state": "Reset",
+     "ky": "Серия 0 · Сброс",
+     "ru": "Серия 0 · Сброс"
+    }
+   ],
+   "w": 224,
+   "h": 48,
+   "note": "3 подряд → ×1,5; 5+ → ×2; ошибка → 0. Подсказка не увеличивает серию. Бонус уровня и скорость не умножаются. KY «серия» ⚠ проверить."
+  },
+  {
+   "name": "QuizProgress",
+   "kind": "progress",
+   "states": [
+    {
+     "state": "Start",
+     "ky": "0 / 10 суроо",
+     "ru": "0 / 10 вопросов"
+    },
+    {
+     "state": "Middle",
+     "ky": "3 / 10 суроо",
+     "ru": "3 / 10 вопросов"
+    },
+    {
+     "state": "Done",
+     "ky": "10 / 10 суроо",
+     "ru": "10 / 10 вопросов"
+    }
+   ],
+   "w": 328,
+   "h": 48,
+   "note": "10 вопросов/заданий. В специальных режимах показываем счётчик объектов, а не фиктивные 10 вопросов."
+  },
+  {
+   "name": "Timer",
+   "kind": "timer",
+   "states": [
+    {
+     "state": "Normal",
+     "ky": "18 сек · +5 упай",
+     "ru": "18 сек · +5 очков"
+    },
+    {
+     "state": "LastFive",
+     "ky": "5 сек · Убакыт аз",
+     "ru": "5 сек · Мало времени"
+    }
+   ],
+   "w": 328,
+   "h": 64,
+   "note": "Чечен 30 с; ответ <10 с даёт +5 отдельно. Последние 5 с: контрастная полоса и иконка. Табун: M×10 с, без бонуса скорости."
+  },
+  {
+   "name": "BottomSheet",
+   "kind": "sheet",
+   "states": [
+    {
+     "state": "Correct",
+     "ky": "Туура! · +10 упай",
+     "ru": "Верно! · +10 очков"
+    },
+    {
+     "state": "Incorrect",
+     "ky": "Туура эмес",
+     "ru": "Неверно"
+    }
+   ],
+   "w": 328,
+   "h": 232,
+   "note": "Смысл и верный ответ на русском. Пример — проверит эксперт. При закрытии таймер остановлен. Сводный лист после Табуна / блюда."
+  },
+  {
+   "name": "Dialog",
+   "kind": "dialog",
+   "states": [
+    {
+     "state": "Reset",
+     "ky": "Прогрессти тазалоо?",
+     "ru": "Сбросить прогресс?"
+    }
+   ],
+   "w": 328,
+   "h": 264,
+   "note": "Подтверждение сообщает: все уровни, юрта, ошибки и баланс обнулятся. Отмена — безопасное действие. Сброс — отдельная красная кнопка."
+  },
+  {
+   "name": "Toast",
+   "kind": "toast",
+   "states": [
+    {
+     "state": "Success",
+     "ky": "+10 упай",
+     "ru": "+10 очков"
+    },
+    {
+     "state": "NoPoints",
+     "ky": "Упай жетпейт",
+     "ru": "Недостаточно очков"
+    },
+    {
+     "state": "Return",
+     "ky": "Кайра ордуна",
+     "ru": "Предмет возвращён"
+    }
+   ],
+   "w": 328,
+   "h": 56,
+   "note": "Не перекрывает цели. 2–3 секунды. Отпускание вне цели или прерывание — возврат без штрафа."
+  },
+  {
+   "name": "Chip",
+   "kind": "chip",
+   "states": [
+    {
+     "state": "Repeat",
+     "ky": "Кайталоо",
+     "ru": "Повтор"
+    },
+    {
+     "state": "Region",
+     "ky": "Нарын",
+     "ru": "Нарын"
+    },
+    {
+     "state": "Occasion",
+     "ky": "Конок келди",
+     "ru": "Пришёл гость"
+    }
+   ],
+   "w": 168,
+   "h": 40,
+   "note": "Повтор выделен иконкой, максимум 3 прошлые ошибки на раунд. Снимается после 2 верных без подсказки подряд."
+  },
+  {
+   "name": "Tag",
+   "kind": "tag",
+   "states": [
+    {
+     "state": "P1",
+     "ky": "P1 · Милдеттүү",
+     "ru": "P1 · Обязательно"
+    },
+    {
+     "state": "P2",
+     "ky": "P2 · Кошумча",
+     "ru": "P2 · Дополнительно"
+    }
+   ],
+   "w": 168,
+   "h": 32,
+   "note": "Приоритет виден в карте кадров. Метки для документации; не помещаются в игровые экраны."
+  },
+  {
+   "name": "YurtProgress",
+   "kind": "yurt",
+   "states": [
+    {
+     "state": "Empty",
+     "ky": "0 / 6 бөлүк",
+     "ru": "0 / 6 частей"
+    },
+    {
+     "state": "Partial",
+     "ky": "2 / 6 бөлүк",
+     "ru": "2 / 6 частей"
+    },
+    {
+     "state": "FinalLocked",
+     "ky": "5 / 6 · Түндүк жабык",
+     "ru": "5 / 6 · Түндүк закрыт"
+    },
+    {
+     "state": "Complete",
+     "ky": "6 / 6 · Боз үй чогулду",
+     "ru": "6 / 6 · Юрта собрана"
+    }
+   ],
+   "w": 328,
+   "h": 296,
+   "note": "Пять игр дают кереге, уук, эшик, туурдук, чий. Түндүк — только финал. «Жер» — фон. Все 6 частей подписаны."
+  },
+  {
+   "name": "PenCard",
+   "kind": "pen",
+   "states": [
+    {
+     "state": "Idle",
+     "ky": "Кер",
+     "ru": "гнедая · пример"
+    },
+    {
+     "state": "Target",
+     "ky": "Кер · Танда",
+     "ru": "Кер · Цель"
+    },
+    {
+     "state": "HintDimmed",
+     "ky": "Кер · Алынды",
+     "ru": "Кер · Убран"
+    },
+    {
+     "state": "Accepted",
+     "ky": "Кер · Туура",
+     "ru": "Кер · Принял"
+    },
+    {
+     "state": "Rejected",
+     "ky": "Кер · Туура эмес",
+     "ru": "Кер · Отказал"
+    },
+    {
+     "state": "CorrectShown",
+     "ky": "Кер · Туура жооп",
+     "ru": "Кер · Верный загон"
+    }
+   ],
+   "w": 144,
+   "h": 112,
+   "note": "Загон 144×112 ≥96×96; название 16. Затемнённая цель не принимает предмет. Иконка ✓/✕; без blur и тяжёлых теней."
+  },
+  {
+   "name": "PersonSeat",
+   "kind": "person",
+   "states": [
+    {
+     "state": "Idle",
+     "ky": "Чоң ата",
+     "ru": "дедушка"
+    },
+    {
+     "state": "Target",
+     "ky": "Чоң ата",
+     "ru": "дедушка · Цель"
+    },
+    {
+     "state": "HintDimmed",
+     "ky": "Чоң ата",
+     "ru": "дедушка · Убран"
+    },
+    {
+     "state": "Accepted",
+     "ky": "Чоң ата",
+     "ru": "дедушка · Принял"
+    },
+    {
+     "state": "Rejected",
+     "ky": "Чоң ата",
+     "ru": "дедушка · Отказал"
+    },
+    {
+     "state": "CorrectShown",
+     "ky": "Чоң ата",
+     "ru": "дедушка · Верный"
+    }
+   ],
+   "w": 104,
+   "h": 120,
+   "note": "Зона 104×128 ≥72×72. В поле 360×640: 8 зон 80×88 на периметре, перенос подписей. Полные термины в выбранной карточке."
+  },
+  {
+   "name": "DragItem",
+   "kind": "drag",
+   "states": [
+    {
+     "state": "Idle",
+     "ky": "Лошадь",
+     "ru": "Потяни или нажми"
+    },
+    {
+     "state": "Selected",
+     "ky": "Лошадь",
+     "ru": "Выбрана · выбери цель"
+    },
+    {
+     "state": "Dragging",
+     "ky": "Лошадь",
+     "ru": "Перетаскивается"
+    },
+    {
+     "state": "Returned",
+     "ky": "Лошадь",
+     "ru": "Вернулась · без штрафа"
+    }
+   ],
+   "w": 144,
+   "h": 112,
+   "note": "Объект ≥64×64. По нажатию выделяется рамкой, повторное нажатие на цель заменяет drag. pointercancel/сворачивание = возврат."
+  },
+  {
+   "name": "StatusBar",
+   "kind": "status",
+   "states": [
+    {
+     "state": "Default",
+     "ky": "9:41",
+     "ru": "9:41"
+    }
+   ],
+   "w": 328,
+   "h": 32,
+   "note": "Системная область вне контента; размер резервируется по safe area устройства."
+  },
+  {
+   "name": "TabBar",
+   "kind": "tab",
+   "states": [
+    {
+     "state": "Home",
+     "ky": "Башкы бет",
+     "ru": "Главная"
+    },
+    {
+     "state": "Progress",
+     "ky": "Башкы бет",
+     "ru": "Главная"
+    },
+    {
+     "state": "Profile",
+     "ky": "Башкы бет",
+     "ru": "Главная"
+    },
+    {
+     "state": "Settings",
+     "ky": "Башкы бет",
+     "ru": "Главная"
+    }
+   ],
+   "w": 328,
+   "h": 72,
+   "note": "Четыре пункта: Главная / Прогресс / Профиль / Настройки. Каждая цель ≥48×48. В игре нижней навигации нет."
+  },
+  {
+   "name": "NameField",
+   "kind": "field",
+   "states": [
+    {
+     "state": "Default",
+     "ky": "Атыңыз",
+     "ru": "Ваше имя"
+    },
+    {
+     "state": "Focused",
+     "ky": "Айбек",
+     "ru": "Айбек"
+    },
+    {
+     "state": "Error",
+     "ky": "Атыңызды жазыңыз",
+     "ru": "Введите имя"
+    }
+   ],
+   "w": 328,
+   "h": 72,
+   "note": "Нужен только локальный профиль. Ошибка — текст и ✕; никакой регистрации."
+  },
+  {
+   "name": "Switch",
+   "kind": "switch",
+   "states": [
+    {
+     "state": "On",
+     "ky": "Үн күйгүзүлгөн",
+     "ru": "Звук включён"
+    },
+    {
+     "state": "Off",
+     "ky": "Үн өчүрүлгөн",
+     "ru": "Звук выключен"
+    }
+   ],
+   "w": 224,
+   "h": 56,
+   "note": "Включено / выключено с подписью. Звук можно отключить, цвет и иконка остаются."
+  },
+  {
+   "name": "Language",
+   "kind": "language",
+   "states": [
+    {
+     "state": "KY",
+     "ky": "Кыргызча",
+     "ru": "Кыргызча"
+    },
+    {
+     "state": "RU",
+     "ky": "Русский",
+     "ru": "Русский"
+    }
+   ],
+   "w": 328,
+   "h": 56,
+   "note": "UI переводится полностью. Кыргызские термины всегда KY, перевод мелкой русской строкой. По умолчанию KY."
+  }
+ ],
+ "screenmap": [
+  {
+   "number": "01",
+   "name": "Сплэш",
+   "priority": "P1",
+   "stage": 1,
+   "states": "основной"
+  },
+  {
+   "number": "02",
+   "name": "Профиль түзүү / Создание профиля",
+   "priority": "P1",
+   "stage": 1,
+   "states": "пустое · заполнено · ошибка имени"
+  },
+  {
+   "number": "03",
+   "name": "Башкы бет / Главная",
+   "priority": "P1",
+   "stage": 1,
+   "states": "0/6 · 2/6 · 5/6 · 6/6"
+  },
+  {
+   "number": "04",
+   "name": "Деңгээл тандоо / Выбор уровня",
+   "priority": "P1",
+   "stage": 1,
+   "states": "открыт · закрыт · пройден"
+  },
+  {
+   "number": "05",
+   "name": "Жыйынтык / Результаты раунда",
+   "priority": "P1",
+   "stage": 1,
+   "states": "пройден · не пройден · бонус уже получен"
+  },
+  {
+   "number": "06",
+   "name": "Сыйлык / Часть юрты",
+   "priority": "P1",
+   "stage": 1,
+   "states": "новая часть · юрта собрана"
+  },
+  {
+   "number": "07",
+   "name": "Прогресс",
+   "priority": "P1",
+   "stage": 1,
+   "states": "пустой · частичный · все уровни пройдены"
+  },
+  {
+   "number": "08",
+   "name": "Профиль",
+   "priority": "P1",
+   "stage": 1,
+   "states": "просмотр · редактирование"
+  },
+  {
+   "number": "09",
+   "name": "Жөндөөлөр / Настройки",
+   "priority": "P1",
+   "stage": 1,
+   "states": "основные · диалог сброса"
+  },
+  {
+   "number": "10",
+   "name": "Упрощённая графика",
+   "priority": "P1",
+   "stage": 1,
+   "states": "предложение · включено"
+  },
+  {
+   "number": "11",
+   "name": "Ошибка контента",
+   "priority": "P1",
+   "stage": 1,
+   "states": "игра временно недоступна"
+  },
+  {
+   "number": "12",
+   "name": "Задание дня",
+   "priority": "P2",
+   "stage": 5,
+   "states": "старт · выполнено · серия и награда"
+  },
+  {
+   "number": "13",
+   "name": "Финальное испытание",
+   "priority": "P2",
+   "stage": 5,
+   "states": "закрыто · открыто · сдал · не сдал"
+  },
+  {
+   "number": "14",
+   "name": "Ошибки и повторение",
+   "priority": "P1",
+   "stage": 1,
+   "states": "список · 1/2 верных · удалено · пусто"
+  },
+  {
+   "number": "15",
+   "name": "Туугандар · семейное дерево",
+   "priority": "P1",
+   "stage": 2,
+   "states": "ожидание · выбор · верно · неверно + лист · подсказка"
+  },
+  {
+   "number": "16",
+   "name": "Малчы · животное и возраст",
+   "priority": "P1",
+   "stage": 2,
+   "states": "ожидание · выбор · верно · неверно + лист · подсказка"
+  },
+  {
+   "number": "17",
+   "name": "Чечен · Макал",
+   "priority": "P1",
+   "stage": 2,
+   "states": "ожидание · выбор · верно · неверно + лист · подсказка · время вышло"
+  },
+  {
+   "number": "18",
+   "name": "Чечен · Табышмак",
+   "priority": "P1",
+   "stage": 2,
+   "states": "ожидание · выбор · верно · неверно + лист · подсказка · время вышло"
+  },
+  {
+   "number": "19",
+   "name": "Жылкычы · уровень 1 / 3 загона",
+   "priority": "P1",
+   "stage": 3,
+   "states": "ожидание · выбрана / drag · верно · неверно + лист · подсказка"
+  },
+  {
+   "number": "20",
+   "name": "Жылкычы · уровень 2 / 4 загона",
+   "priority": "P1",
+   "stage": 3,
+   "states": "ожидание · выбрана / drag · верно · неверно + лист · подсказка"
+  },
+  {
+   "number": "21",
+   "name": "Жылкычы · уровень 3 / 6 загонов",
+   "priority": "P1",
+   "stage": 3,
+   "states": "ожидание · выбрана / drag · верно · неверно + лист · подсказка · 360×640"
+  },
+  {
+   "number": "22",
+   "name": "Табун · уровень 2 / 3 лошади",
+   "priority": "P1",
+   "stage": 3,
+   "states": "старт · выбрана · таймер · подсказка · итоги табуна · тайм-аут"
+  },
+  {
+   "number": "23",
+   "name": "Табун · уровень 3 / 5 лошадей",
+   "priority": "P1",
+   "stage": 3,
+   "states": "старт · выбрана · таймер · подсказка · итоги табуна · тайм-аут"
+  },
+  {
+   "number": "24",
+   "name": "Дасторкон · уровень 1 / 4 места",
+   "priority": "P1",
+   "stage": 4,
+   "states": "ожидание · выбран / drag · верно · неверно + лист · подсказка"
+  },
+  {
+   "number": "25",
+   "name": "Дасторкон · уровень 2 / 6 мест",
+   "priority": "P1",
+   "stage": 4,
+   "states": "ожидание · выбран / drag · верно · неверно + лист · подсказка"
+  },
+  {
+   "number": "26",
+   "name": "Дасторкон · уровень 3 / 8 мест",
+   "priority": "P1",
+   "stage": 4,
+   "states": "ожидание · выбран / drag · верно · неверно + лист · подсказка · 360×640"
+  },
+  {
+   "number": "27",
+   "name": "Всё блюдо · уровень 2 / 4 куска",
+   "priority": "P1",
+   "stage": 4,
+   "states": "старт · выбор · уважение · подсказка · идеальное · провал · сводный лист"
+  },
+  {
+   "number": "28",
+   "name": "Всё блюдо · уровень 3 / 6 кусков",
+   "priority": "P1",
+   "stage": 4,
+   "states": "старт · выбор · уважение · подсказка · идеальное · провал · сводный лист"
+  },
+  {
+   "number": "29",
+   "name": "Туугандар · выбор роли",
+   "priority": "P2",
+   "stage": 5,
+   "states": "девушка · парень"
+  },
+  {
+   "number": "30",
+   "name": "Туугандар · обратный режим",
+   "priority": "P2",
+   "stage": 5,
+   "states": "ожидание · человек выбран · верно · неверно · подсказка"
+  },
+  {
+   "number": "31",
+   "name": "Туугандар · Собери дерево",
+   "priority": "P2",
+   "stage": 5,
+   "states": "ожидание · drag / tap · проверка · верно · неверно · подсказка"
+  },
+  {
+   "number": "32",
+   "name": "Малчы · Вырасти животное",
+   "priority": "P2",
+   "stage": 5,
+   "states": "кулун → тай → кунан · пояснения"
+  },
+  {
+   "number": "33",
+   "name": "Малчы · возрастная шкала",
+   "priority": "P2",
+   "stage": 5,
+   "states": "ожидание · drag / tap · верно · неверно · подсказка"
+  },
+  {
+   "number": "34",
+   "name": "Чечен · сборка пословицы",
+   "priority": "P2",
+   "stage": 5,
+   "states": "ожидание · плашки / tap · Проверить · верно · неверно · подсказка"
+  },
+  {
+   "number": "35",
+   "name": "Чечен · загадка по строчкам",
+   "priority": "P2",
+   "stage": 5,
+   "states": "1-я / 2-я / 3-я строки · 20/15/10 · верно · неверно"
+  },
+  {
+   "number": "36",
+   "name": "Жылкычы · поймай лошадь",
+   "priority": "P2",
+   "stage": 5,
+   "states": "бродит · поймана · drag · верно · неверно"
+  },
+  {
+   "number": "37",
+   "name": "Дасторкон · неожиданный гость",
+   "priority": "P2",
+   "stage": 5,
+   "states": "новый гость · перераздача · подтверждение"
+  }
+ ],
+ "assumptions": [
+  "A01. Приложен только текст; docx и скриншотов нет. Старый файл не открывался. Палитра основана на разделе 4, новый файл создаётся отдельно.",
+  "A02. Термины и ответы всегда по-кыргызски с русской подписью. Интерфейс переключается KY/RU. Спорные KY формулировки отмечены ⚠ для носителя.",
+  "A03. Нет тёмной темы. Noto Sans в Figma; HTML — системный стек с кириллическим запасным шрифтом. Проверяем ң, ө, ү и четыре контрольных слова.",
+  "A04. Части по порядку игр: Туугандар → кереге; Жылкычы → уук; Малчы → эшик; Чечен → туурдук; Дасторкон → чий. Түндүк за финал.",
+  "A05. Дасторкон уровень 2: чоң ата, чоң эне, ата, эне, таяке, күйөө бала; уровень 3 добавляет келин и бала.",
+  "A06. Табун: 10 лошадей за раунд; группы L2: 3+3+3+1, L3: 5+5. Общий таймер группы M×10 с. Пояснения только после группы.",
+  "A07. Всё блюдо: 2 блюда; L2 8 кусков / порог 6 верных; L3 12 кусков / порог 9 верных. 100 уважения на каждое блюдо; −20 за ошибку; ноль проваливает текущее блюдо. Пояснения после блюда.",
+  "A08. Подсказка на объект в специальных режимах. Ошибки по незавершённым объектам при тайм-ауте учитываются по одному на объект. Предмет мимо цели или pointercancel — без ошибки.",
+  "A09. Множитель действует на текущий верный ответ, достигший порога: 3-й → 15, 5-й → 20. Ответ с подсказкой сохраняет множитель, но не растит серию; ошибка сбрасывает её.",
+  "A10. +20 за идеально разданное блюдо считаем отдельным бонусом без множителя. Это решение баланса надо подтвердить руководителю.",
+  "A11. Задание дня: локальная дата, 5 вопросов, повтор доступен без второй награды; +25 один раз за день при 5/5. Финал: 15 заданий, 12/15, без подсказок и без 30-секундного таймера Чечен. Оба решения требуют подтверждения.",
+  "A12. Все учебные соответствия, масти, возрастные термины, пословицы и особенно устукан → родственник — пример; проверит эксперт. Не закреплять неоднозначную традицию как факт.",
+  "A13. Ошибки вынесены в отдельный кадр 14 (добавление к 01–11). Физические варианты кадров имеют общий номер и суффикс состояния; базовая нумерация 01–37 не меняется.",
+  "A14. На 360×640 область шапки занимает 168, нижняя safe area 16, остаётся 456 для игры. Загон ≈152×100; лошадь 72×72. Для 8 родственников зоны 80×88; длинные имена переносятся. Проверка полных экранов — на этапах 3–4."
+ ],
+ "animations": [
+  [
+   "Верный ответ",
+   "Рамка зелёная + ✓; +10/15/20 к балансу",
+   "500 мс",
+   "короткий колокольчик",
+   "цвет, ✓, статичный прирост"
+  ],
+  [
+   "Неверный ответ",
+   "Отказ + ✕ + подпись; сброс серии",
+   "300 мс",
+   "мягкий низкий тон",
+   "✕, подпись, серия 0"
+  ],
+  [
+   "Ответ с подсказкой",
+   "Прирост очков, серия без роста",
+   "400 мс",
+   "короткий колокольчик",
+   "прирост и прежняя серия"
+  ],
+  [
+   "Подсказка",
+   "Один неверный вариант затемняется; −20",
+   "200 мс",
+   "тихий щелчок",
+   "исключённый вариант и −20"
+  ],
+  [
+   "Комбо 3 / 5",
+   "Бейдж увеличивается до 1,08 → 1",
+   "320 мс",
+   "два коротких тона",
+   "×1,5 / ×2 и серия"
+  ],
+  [
+   "Сброс комбо",
+   "Молния гаснет; серия 0",
+   "200 мс",
+   "без дополнительного",
+   "статичный сброс"
+  ],
+  [
+   "Захват объекта",
+   "Контрастный контур выбранного предмета",
+   "120 мс",
+   "тихий щелчок",
+   "контур и подпись «выбран»"
+  ],
+  [
+   "Перетаскивание",
+   "Подсветка только цели под пальцем",
+   "каждый кадр",
+   "нет",
+   "та же подсветка, без blur"
+  ],
+  [
+   "Верный drop",
+   "Предмет перемещается в цель + ✓",
+   "240 мс",
+   "короткий колокольчик",
+   "предмет в цели и ✓"
+  ],
+  [
+   "Неверный drop",
+   "Отказ, возврат, правильная цель + ✓",
+   "300 мс",
+   "мягкий низкий тон",
+   "возврат, ✕, верная цель"
+  ],
+  [
+   "Мимо / прерывание",
+   "Возврат в исходную позицию, без штрафа",
+   "180 мс",
+   "нет",
+   "мгновенный возврат"
+  ],
+  [
+   "Последние 5 с",
+   "Контрастная полоса и часы; лёгкий пульс",
+   "5×800 мс",
+   "один тихий сигнал",
+   "секунды, полоса, иконка"
+  ],
+  [
+   "Время вышло",
+   "Таймер 0 + ✕; фиксация ошибки",
+   "200 мс",
+   "мягкий низкий тон",
+   "0, ✕ и подпись"
+  ],
+  [
+   "Пояснение",
+   "Лист снизу; таймер приостановлен",
+   "240 мс",
+   "нет",
+   "появляется без движения"
+  ],
+  [
+   "Идеальное блюдо",
+   "+20, гости принимают, уважение 100",
+   "450 мс",
+   "пара светлых нот",
+   "+20 и ✓"
+  ],
+  [
+   "Падение уважения",
+   "Полоса −20; подпись ошибки",
+   "250 мс",
+   "мягкий низкий тон",
+   "новое значение и ✕"
+  ],
+  [
+   "Часть юрты",
+   "Деталь встаёт в силуэт, +✓",
+   "600 мс",
+   "три светлые ноты",
+   "деталь и подпись награды"
+  ],
+  [
+   "Toast",
+   "Появление / исчезновение",
+   "150 / 2000 мс",
+   "нет",
+   "статичный текст 2 с"
+  ]
+ ],
+ "rules": [
+  "Раунд 10 заданий; база 10 очков. Уровень пройден с 7/10. В каждой игре 3 уровня.",
+  "Первый бонус L1/L2/L3: +50/+100/+150. Показываем отдельной строкой, не умножаем.",
+  "Подсказка −20, 1 на вопрос / 3 на раунд; недоступна при балансе <20. Вариант или цель исключается.",
+  "Комбо видно всегда: серия 0 / ×1, 3 / ×1,5, 5+ / ×2. Ошибка обнуляет; подсказка не растит.",
+  "До 3 вопросов из ошибок; убрать из списка после 2 верных подряд без подсказки.",
+  "Чечен: 30 с; быстрее 10 с +5; тайм-аут ошибка; смысл в пояснении на русском.",
+  "Табун: 10 лошадей / раунд; таймер группы; счётчики «табун N/M», «лошадь X/10».",
+  "Всё блюдо: 2 блюда, 4/6 кусков, уважение 100 → −20; +20 за идеальное блюдо.",
+  "Результаты: очки раунда, бонус уровня, верные, ошибки, финальный баланс.",
+  "Юрта: 5 игровых частей + финальный түндүк. Финал 15 заданий, ≥12 верных; подсказок нет.",
+  "Настройки: звук, язык, упрощённая графика, полный сброс включая баланс.",
+  "Перетаскивание без прокрутки; tap → tap, drop мимо или прерывание — без штрафа."
+ ]
+}

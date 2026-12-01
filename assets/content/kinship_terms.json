@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "term-ata",
+      "name_ky": "Ата",
+      "name_ru": "отец",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-ene",
+      "name_ky": "Эне",
+      "name_ru": "мать",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-chong_ata",
+      "name_ky": "Чоң ата",
+      "name_ru": "дедушка (отец отца)",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-chong_ene",
+      "name_ky": "Чоң эне",
+      "name_ru": "бабушка (мать отца)",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-tayata",
+      "name_ky": "Таята",
+      "name_ru": "дедушка по матери",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-taene",
+      "name_ky": "Таене",
+      "name_ru": "бабушка по матери",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-aga",
+      "name_ky": "Ага",
+      "name_ru": "старший брат",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-eje",
+      "name_ky": "Эже",
+      "name_ru": "старшая сестра",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-ini",
+      "name_ky": "Ини",
+      "name_ru": "младший брат",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-karyndash",
+      "name_ky": "Карындаш",
+      "name_ru": "младшая сестра (у мужчины)",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-singdi",
+      "name_ky": "Сиңди",
+      "name_ru": "младшая сестра (у женщины)",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-uul",
+      "name_ky": "Уул",
+      "name_ru": "сын",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kyz",
+      "name_ky": "Кыз",
+      "name_ru": "дочь",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-nebere",
+      "name_ky": "Небере",
+      "name_ru": "внук, внучка",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-chobore",
+      "name_ky": "Чөбөрө",
+      "name_ru": "правнук, правнучка",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-jeen",
+      "name_ky": "Жээн",
+      "name_ru": "племянник, племянница (дети сестры); внук от дочери",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-tayake",
+      "name_ky": "Таяке",
+      "name_ru": "дядя по матери",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-taeje",
+      "name_ky": "Таеже",
+      "name_ru": "тётя по матери",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-bolo",
+      "name_ky": "Бөлө",
+      "name_ru": "двоюродные (дети сестёр)",
+      "category": "blood",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-jenge",
+      "name_ky": "Жеңе",
+      "name_ru": "жена старшего брата или дяди",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-jezde",
+      "name_ky": "Жезде",
+      "name_ru": "муж старшей сестры",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kelin",
+      "name_ky": "Келин",
+      "name_ru": "невестка (жена сына или младшего брата)",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kuyoo_bala",
+      "name_ky": "Күйөө бала",
+      "name_ru": "зять (муж дочери)",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-abysyn",
+      "name_ky": "Абысын",
+      "name_ru": "жёны братьев (друг для друга)",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-baja",
+      "name_ky": "Бажа",
+      "name_ru": "мужья сестёр (друг для друга)",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kayyn_ata",
+      "name_ky": "Кайын ата",
+      "name_ru": "свёкор, тесть",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kayyn_ene",
+      "name_ky": "Кайын эне",
+      "name_ru": "свекровь, тёща",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kayyn_aga",
+      "name_ky": "Кайын ага",
+      "name_ru": "старший брат мужа или жены",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kayyn_eje",
+      "name_ky": "Кайын эже",
+      "name_ru": "старшая сестра мужа или жены",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kayni",
+      "name_ky": "Кайни",
+      "name_ru": "младший брат мужа",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-baldyz",
+      "name_ky": "Балдыз",
+      "name_ru": "младший брат или сестра жены",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kuyoo",
+      "name_ky": "Күйөө",
+      "name_ru": "муж",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-ayal",
+      "name_ky": "Аял",
+      "name_ru": "жена",
+      "category": "marriage",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kuda",
+      "name_ky": "Куда",
+      "name_ru": "сват (отец зятя или невестки)",
+      "category": "inter_family",
+      "review": "needs_expert"
+    },
+    {
+      "id": "term-kudagyy",
+      "name_ky": "Кудагый",
+      "name_ru": "сватья (мать зятя или невестки)",
+      "category": "inter_family",
+      "review": "needs_expert"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "round": {
+    "size": 10,
+    "min_size": 5
+  },
+  "scoring": {
+    "correct_points": 10
+  },
+  "levels": {
+    "count": 3,
+    "pass_ratio": 0.7,
+    "first_pass_bonus": {
+      "1": 50,
+      "2": 100,
+      "3": 150
+    }
+  },
+  "hint": {
+    "price": 20,
+    "per_question": 1,
+    "per_round": 3,
+    "effects": {
+      "tuugandar": "remove_wrong_option",
+      "malchy": "remove_wrong_option",
+      "chechen": "remove_wrong_option",
+      "jylkychy": "disable_wrong_pen",
+      "dastorkon": "disable_wrong_recipient",
+      "ordering": "pin_one_item"
+    }
+  },
+  "streak": {
+    "tiers": [
+      {
+        "min": 3,
+        "multiplier": 1.5
+      },
+      {
+        "min": 5,
+        "multiplier": 2.0
+      }
+    ]
+  },
+  "mistakes": {
+    "max_per_round": 3,
+    "remove_after_correct_streak": 2
+  },
+  "chechen": {
+    "timer_seconds": 30,
+    "speed_bonus": {
+      "within_seconds": 10,
+      "points": 5
+    },
+    "speed_bonus_with_hint": true,
+    "riddle_lines": {
+      "first_line_points": 20,
+      "step": 5,
+      "min_points": 10
+    }
+  },
+  "tabun": {
+    "horses_per_round": 10,
+    "herd_size": {
+      "1": 1,
+      "2": 3,
+      "3": 5
+    },
+    "seconds_per_horse": 10,
+    "wander": {
+      "level": 3,
+      "period_seconds": 6
+    }
+  },
+  "dish": {
+    "dishes_per_round": 2,
+    "pieces": {
+      "1": 1,
+      "2": 4,
+      "3": 6
+    },
+    "perfect_bonus": 20
+  },
+  "respect": {
+    "start": 100,
+    "penalty": 20,
+    "fail_at": 0
+  },
+  "yurt": {
+    "require_levels": 3,
+    "parts": {
+      "tuugandar": "kerege",
+      "jylkychy": "uuk",
+      "malchy": "eshik",
+      "chechen": "tuurduk",
+      "dastorkon": "chiy"
+    },
+    "final_part": "tunduk"
+  },
+  "exam": {
+    "enabled": true,
+    "questions_per_game": 3,
+    "level": 3,
+    "pass_correct": 12
+  },
+  "daily": {
+    "enabled": true,
+    "reward": 25,
+    "reward_requires_perfect": true,
+    "repeat_answer_points": false,
+    "streak_bonus_per_day": 0,
+    "streak_bonus_max": 0
+  },
+  "performance": {
+    "low_fps": 30,
+    "low_fps_seconds": 5
+  }
+}

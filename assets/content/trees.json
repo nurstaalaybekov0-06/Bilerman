@@ -1,0 +1,812 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "tree-maternal",
+      "nodes": [
+        {
+          "id": "tayata",
+          "sex": "m",
+          "gen": -2,
+          "col": 2.0
+        },
+        {
+          "id": "taene",
+          "sex": "f",
+          "gen": -2,
+          "col": 3.0
+        },
+        {
+          "id": "ata",
+          "sex": "m",
+          "gen": -1,
+          "col": 0.5,
+          "label_ky": "Атаң",
+          "label_ru": "Папа"
+        },
+        {
+          "id": "apa",
+          "sex": "f",
+          "gen": -1,
+          "col": 1.5,
+          "label_ky": "Апаң",
+          "label_ru": "Мама"
+        },
+        {
+          "id": "tayake",
+          "sex": "m",
+          "gen": -1,
+          "col": 2.5
+        },
+        {
+          "id": "taeje",
+          "sex": "f",
+          "gen": -1,
+          "col": 3.5
+        },
+        {
+          "id": "me",
+          "sex": "m",
+          "gen": 0,
+          "col": 1.0,
+          "me": true
+        },
+        {
+          "id": "bolo",
+          "sex": "m",
+          "gen": 0,
+          "col": 3.5
+        }
+      ],
+      "couples": [
+        [
+          "ata",
+          "apa"
+        ],
+        [
+          "tayata",
+          "taene"
+        ]
+      ],
+      "children": {
+        "me": [
+          "ata",
+          "apa"
+        ],
+        "apa": [
+          "tayata",
+          "taene"
+        ],
+        "tayake": [
+          "tayata",
+          "taene"
+        ],
+        "taeje": [
+          "tayata",
+          "taene"
+        ],
+        "bolo": [
+          "taeje"
+        ]
+      }
+    },
+    {
+      "id": "tree-paternal",
+      "nodes": [
+        {
+          "id": "chong_ata",
+          "sex": "m",
+          "gen": -2,
+          "col": 0.5
+        },
+        {
+          "id": "chong_ene",
+          "sex": "f",
+          "gen": -2,
+          "col": 1.5
+        },
+        {
+          "id": "ata",
+          "sex": "m",
+          "gen": -1,
+          "col": 1.0,
+          "label_ky": "Атаң",
+          "label_ru": "Папа"
+        },
+        {
+          "id": "apa",
+          "sex": "f",
+          "gen": -1,
+          "col": 2.0,
+          "label_ky": "Апаң",
+          "label_ru": "Мама"
+        },
+        {
+          "id": "me",
+          "sex": "f",
+          "gen": 0,
+          "col": 1.5,
+          "me": true
+        }
+      ],
+      "couples": [
+        [
+          "chong_ata",
+          "chong_ene"
+        ],
+        [
+          "ata",
+          "apa"
+        ]
+      ],
+      "children": {
+        "ata": [
+          "chong_ata",
+          "chong_ene"
+        ],
+        "me": [
+          "ata",
+          "apa"
+        ]
+      }
+    },
+    {
+      "id": "tree-siblings-m",
+      "nodes": [
+        {
+          "id": "ata",
+          "sex": "m",
+          "gen": -1,
+          "col": 1.5,
+          "label_ky": "Атаң",
+          "label_ru": "Папа"
+        },
+        {
+          "id": "apa",
+          "sex": "f",
+          "gen": -1,
+          "col": 2.5,
+          "label_ky": "Апаң",
+          "label_ru": "Мама"
+        },
+        {
+          "id": "aga",
+          "sex": "m",
+          "gen": 0,
+          "col": 0.0
+        },
+        {
+          "id": "aga_wife",
+          "sex": "f",
+          "gen": 0,
+          "col": 0.9
+        },
+        {
+          "id": "eje",
+          "sex": "f",
+          "gen": 0,
+          "col": 1.9
+        },
+        {
+          "id": "eje_husband",
+          "sex": "m",
+          "gen": 0,
+          "col": 2.8
+        },
+        {
+          "id": "me",
+          "sex": "m",
+          "gen": 0,
+          "col": 3.7,
+          "me": true
+        },
+        {
+          "id": "ini",
+          "sex": "m",
+          "gen": 0,
+          "col": 4.6
+        },
+        {
+          "id": "ini_wife",
+          "sex": "f",
+          "gen": 0,
+          "col": 5.5
+        },
+        {
+          "id": "karyndash",
+          "sex": "f",
+          "gen": 0,
+          "col": 6.4
+        },
+        {
+          "id": "jeen",
+          "sex": "m",
+          "gen": 1,
+          "col": 2.35
+        }
+      ],
+      "couples": [
+        [
+          "ata",
+          "apa"
+        ],
+        [
+          "aga",
+          "aga_wife"
+        ],
+        [
+          "eje_husband",
+          "eje"
+        ],
+        [
+          "ini",
+          "ini_wife"
+        ]
+      ],
+      "children": {
+        "aga": [
+          "ata",
+          "apa"
+        ],
+        "eje": [
+          "ata",
+          "apa"
+        ],
+        "me": [
+          "ata",
+          "apa"
+        ],
+        "ini": [
+          "ata",
+          "apa"
+        ],
+        "karyndash": [
+          "ata",
+          "apa"
+        ],
+        "jeen": [
+          "eje_husband",
+          "eje"
+        ]
+      }
+    },
+    {
+      "id": "tree-siblings-f",
+      "nodes": [
+        {
+          "id": "ata",
+          "sex": "m",
+          "gen": -1,
+          "col": 1.0,
+          "label_ky": "Атаң",
+          "label_ru": "Папа"
+        },
+        {
+          "id": "apa",
+          "sex": "f",
+          "gen": -1,
+          "col": 2.0,
+          "label_ky": "Апаң",
+          "label_ru": "Мама"
+        },
+        {
+          "id": "eje",
+          "sex": "f",
+          "gen": 0,
+          "col": 0.5
+        },
+        {
+          "id": "me",
+          "sex": "f",
+          "gen": 0,
+          "col": 1.5,
+          "me": true
+        },
+        {
+          "id": "singdi",
+          "sex": "f",
+          "gen": 0,
+          "col": 2.5
+        }
+      ],
+      "couples": [
+        [
+          "ata",
+          "apa"
+        ]
+      ],
+      "children": {
+        "eje": [
+          "ata",
+          "apa"
+        ],
+        "me": [
+          "ata",
+          "apa"
+        ],
+        "singdi": [
+          "ata",
+          "apa"
+        ]
+      }
+    },
+    {
+      "id": "tree-children-m",
+      "nodes": [
+        {
+          "id": "me",
+          "sex": "m",
+          "gen": 0,
+          "col": 1.0,
+          "me": true
+        },
+        {
+          "id": "wife",
+          "sex": "f",
+          "gen": 0,
+          "col": 2.0,
+          "label_ky": "Аялың",
+          "label_ru": "Жена"
+        },
+        {
+          "id": "kuda",
+          "sex": "m",
+          "gen": 0,
+          "col": 4.0
+        },
+        {
+          "id": "kudagyy",
+          "sex": "f",
+          "gen": 0,
+          "col": 5.0
+        },
+        {
+          "id": "uul",
+          "sex": "m",
+          "gen": 1,
+          "col": 1.0,
+          "label_ky": "Уулуң",
+          "label_ru": "Сын"
+        },
+        {
+          "id": "kelin",
+          "sex": "f",
+          "gen": 1,
+          "col": 2.0,
+          "label_ky": "Келиниң",
+          "label_ru": "Невестка"
+        },
+        {
+          "id": "kyz",
+          "sex": "f",
+          "gen": 1,
+          "col": 3.5,
+          "label_ky": "Кызың",
+          "label_ru": "Дочь"
+        },
+        {
+          "id": "nebere",
+          "sex": "m",
+          "gen": 2,
+          "col": 1.5
+        }
+      ],
+      "couples": [
+        [
+          "me",
+          "wife"
+        ],
+        [
+          "uul",
+          "kelin"
+        ],
+        [
+          "kuda",
+          "kudagyy"
+        ]
+      ],
+      "children": {
+        "uul": [
+          "me",
+          "wife"
+        ],
+        "kyz": [
+          "me",
+          "wife"
+        ],
+        "kelin": [
+          "kuda",
+          "kudagyy"
+        ],
+        "nebere": [
+          "uul",
+          "kelin"
+        ]
+      }
+    },
+    {
+      "id": "tree-children-f",
+      "nodes": [
+        {
+          "id": "husband",
+          "sex": "m",
+          "gen": 0,
+          "col": 0.5,
+          "label_ky": "Күйөөң",
+          "label_ru": "Муж"
+        },
+        {
+          "id": "me",
+          "sex": "f",
+          "gen": 0,
+          "col": 1.5,
+          "me": true
+        },
+        {
+          "id": "kuda",
+          "sex": "m",
+          "gen": 0,
+          "col": 3.0
+        },
+        {
+          "id": "kudagyy",
+          "sex": "f",
+          "gen": 0,
+          "col": 4.0
+        },
+        {
+          "id": "kyz",
+          "sex": "f",
+          "gen": 1,
+          "col": 1.0,
+          "label_ky": "Кызың",
+          "label_ru": "Дочь"
+        },
+        {
+          "id": "kuyoo_bala",
+          "sex": "m",
+          "gen": 1,
+          "col": 2.5,
+          "label_ky": "Күйөө балаң",
+          "label_ru": "Зять"
+        }
+      ],
+      "couples": [
+        [
+          "husband",
+          "me"
+        ],
+        [
+          "kuda",
+          "kudagyy"
+        ],
+        [
+          "kuyoo_bala",
+          "kyz"
+        ]
+      ],
+      "children": {
+        "kyz": [
+          "husband",
+          "me"
+        ],
+        "kuyoo_bala": [
+          "kuda",
+          "kudagyy"
+        ]
+      }
+    },
+    {
+      "id": "tree-children-m2",
+      "nodes": [
+        {
+          "id": "me",
+          "sex": "m",
+          "gen": 0,
+          "col": 0.5,
+          "me": true
+        },
+        {
+          "id": "wife",
+          "sex": "f",
+          "gen": 0,
+          "col": 1.5,
+          "label_ky": "Аялың",
+          "label_ru": "Жена"
+        },
+        {
+          "id": "kuda",
+          "sex": "m",
+          "gen": 0,
+          "col": 3.0
+        },
+        {
+          "id": "kudagyy",
+          "sex": "f",
+          "gen": 0,
+          "col": 4.0
+        },
+        {
+          "id": "kyz",
+          "sex": "f",
+          "gen": 1,
+          "col": 1.0,
+          "label_ky": "Кызың",
+          "label_ru": "Дочь"
+        },
+        {
+          "id": "kuyoo_bala",
+          "sex": "m",
+          "gen": 1,
+          "col": 2.5,
+          "label_ky": "Күйөө балаң",
+          "label_ru": "Зять"
+        }
+      ],
+      "couples": [
+        [
+          "me",
+          "wife"
+        ],
+        [
+          "kuda",
+          "kudagyy"
+        ],
+        [
+          "kuyoo_bala",
+          "kyz"
+        ]
+      ],
+      "children": {
+        "kyz": [
+          "me",
+          "wife"
+        ],
+        "kuyoo_bala": [
+          "kuda",
+          "kudagyy"
+        ]
+      }
+    },
+    {
+      "id": "tree-children-f2",
+      "nodes": [
+        {
+          "id": "husband",
+          "sex": "m",
+          "gen": 0,
+          "col": 0.5,
+          "label_ky": "Күйөөң",
+          "label_ru": "Муж"
+        },
+        {
+          "id": "me",
+          "sex": "f",
+          "gen": 0,
+          "col": 1.5,
+          "me": true
+        },
+        {
+          "id": "kuda",
+          "sex": "m",
+          "gen": 0,
+          "col": 3.0
+        },
+        {
+          "id": "kudagyy",
+          "sex": "f",
+          "gen": 0,
+          "col": 4.0
+        },
+        {
+          "id": "uul",
+          "sex": "m",
+          "gen": 1,
+          "col": 1.0,
+          "label_ky": "Уулуң",
+          "label_ru": "Сын"
+        },
+        {
+          "id": "kelin",
+          "sex": "f",
+          "gen": 1,
+          "col": 2.5,
+          "label_ky": "Келиниң",
+          "label_ru": "Невестка"
+        }
+      ],
+      "couples": [
+        [
+          "husband",
+          "me"
+        ],
+        [
+          "kuda",
+          "kudagyy"
+        ],
+        [
+          "uul",
+          "kelin"
+        ]
+      ],
+      "children": {
+        "uul": [
+          "husband",
+          "me"
+        ],
+        "kelin": [
+          "kuda",
+          "kudagyy"
+        ]
+      }
+    },
+    {
+      "id": "tree-wife-family",
+      "nodes": [
+        {
+          "id": "kayyn_ata",
+          "sex": "m",
+          "gen": -1,
+          "col": 2.5
+        },
+        {
+          "id": "kayyn_ene",
+          "sex": "f",
+          "gen": -1,
+          "col": 3.5
+        },
+        {
+          "id": "me",
+          "sex": "m",
+          "gen": 0,
+          "col": 0.0,
+          "me": true
+        },
+        {
+          "id": "wife",
+          "sex": "f",
+          "gen": 0,
+          "col": 1.0,
+          "label_ky": "Аялың",
+          "label_ru": "Жена"
+        },
+        {
+          "id": "kayyn_aga",
+          "sex": "m",
+          "gen": 0,
+          "col": 2.0
+        },
+        {
+          "id": "kayyn_eje",
+          "sex": "f",
+          "gen": 0,
+          "col": 3.0
+        },
+        {
+          "id": "baja",
+          "sex": "m",
+          "gen": 0,
+          "col": 4.0
+        },
+        {
+          "id": "baldyz",
+          "sex": "f",
+          "gen": 0,
+          "col": 5.0
+        }
+      ],
+      "couples": [
+        [
+          "kayyn_ata",
+          "kayyn_ene"
+        ],
+        [
+          "me",
+          "wife"
+        ],
+        [
+          "baja",
+          "kayyn_eje"
+        ]
+      ],
+      "children": {
+        "wife": [
+          "kayyn_ata",
+          "kayyn_ene"
+        ],
+        "kayyn_aga": [
+          "kayyn_ata",
+          "kayyn_ene"
+        ],
+        "kayyn_eje": [
+          "kayyn_ata",
+          "kayyn_ene"
+        ],
+        "baldyz": [
+          "kayyn_ata",
+          "kayyn_ene"
+        ]
+      }
+    },
+    {
+      "id": "tree-husband-family",
+      "nodes": [
+        {
+          "id": "kayyn_ata",
+          "sex": "m",
+          "gen": -1,
+          "col": 1.5
+        },
+        {
+          "id": "kayyn_ene",
+          "sex": "f",
+          "gen": -1,
+          "col": 2.5
+        },
+        {
+          "id": "abysyn",
+          "sex": "f",
+          "gen": 0,
+          "col": 0.0
+        },
+        {
+          "id": "husband_aga",
+          "sex": "m",
+          "gen": 0,
+          "col": 1.0,
+          "label_ky": "Күйөөңдүн агасы",
+          "label_ru": "Старший брат мужа"
+        },
+        {
+          "id": "husband",
+          "sex": "m",
+          "gen": 0,
+          "col": 2.0,
+          "label_ky": "Күйөөң",
+          "label_ru": "Муж"
+        },
+        {
+          "id": "me",
+          "sex": "f",
+          "gen": 0,
+          "col": 3.0,
+          "me": true
+        },
+        {
+          "id": "kayni",
+          "sex": "m",
+          "gen": 0,
+          "col": 4.0
+        }
+      ],
+      "couples": [
+        [
+          "kayyn_ata",
+          "kayyn_ene"
+        ],
+        [
+          "husband_aga",
+          "abysyn"
+        ],
+        [
+          "husband",
+          "me"
+        ]
+      ],
+      "children": {
+        "husband_aga": [
+          "kayyn_ata",
+          "kayyn_ene"
+        ],
+        "husband": [
+          "kayyn_ata",
+          "kayyn_ene"
+        ],
+        "kayni": [
+          "kayyn_ata",
+          "kayyn_ene"
+        ]
+      }
+    }
+  ]
+}

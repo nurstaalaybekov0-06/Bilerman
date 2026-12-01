@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bash",
+      "name_ky": "Баш",
+      "name_ru": "голова",
+      "image": "assets/images/ustukans/bash.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "jambash",
+      "name_ky": "Жамбаш",
+      "name_ru": "тазовая часть",
+      "image": "assets/images/ustukans/jambash.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "kuyruk",
+      "name_ky": "Куйрук",
+      "name_ru": "курдюк",
+      "image": "assets/images/ustukans/kuyruk.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "daly",
+      "name_ky": "Далы",
+      "name_ru": "лопатка",
+      "image": "assets/images/ustukans/daly.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "karjilik",
+      "name_ky": "Кары жилик",
+      "name_ru": "передняя голень",
+      "image": "assets/images/ustukans/karjilik.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "jotojilik",
+      "name_ky": "Жото жилик",
+      "name_ru": "задняя голень",
+      "image": "assets/images/ustukans/jotojilik.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tosh",
+      "name_ky": "Төш",
+      "name_ru": "грудинка",
+      "image": "assets/images/ustukans/tosh.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "kashkajilik",
+      "name_ky": "Кашка жилик",
+      "name_ru": "бедренная часть",
+      "image": "assets/images/ustukans/kashkajilik.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "kabyrga",
+      "name_ky": "Кабырга",
+      "name_ru": "рёбра",
+      "image": "assets/images/ustukans/kabyrga.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "moyun",
+      "name_ky": "Моюн",
+      "name_ru": "шейная часть",
+      "image": "assets/images/ustukans/moyun.webp",
+      "review": "needs_expert"
+    }
+  ]
+}

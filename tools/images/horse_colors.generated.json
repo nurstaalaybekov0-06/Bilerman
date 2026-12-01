@@ -1,0 +1,74 @@
+[
+  {
+    "id": "ker",
+    "name_ky": "Кер",
+    "name_ru": "рыжая",
+    "sample_image": "assets/images/horses/ker-sample.webp",
+    "images": [
+      "assets/images/horses/ker-1.webp",
+      "assets/images/horses/ker-2.webp",
+      "assets/images/horses/ker-3.webp"
+    ],
+    "review": "needs_expert"
+  },
+  {
+    "id": "chabdar",
+    "name_ky": "Чабдар",
+    "name_ru": "буланая (саврасая?)",
+    "sample_image": "assets/images/horses/chabdar-sample.webp",
+    "images": [
+      "assets/images/horses/chabdar-1.webp",
+      "assets/images/horses/chabdar-2.webp",
+      "assets/images/horses/chabdar-3.webp"
+    ],
+    "review": "needs_expert"
+  },
+  {
+    "id": "kuron",
+    "name_ky": "Күрөң",
+    "name_ru": "бурая",
+    "sample_image": "assets/images/horses/kuron-sample.webp",
+    "images": [
+      "assets/images/horses/kuron-1.webp",
+      "assets/images/horses/kuron-2.webp",
+      "assets/images/horses/kuron-3.webp"
+    ],
+    "review": "needs_expert"
+  },
+  {
+    "id": "toru",
+    "name_ky": "Тору",
+    "name_ru": "гнедая",
+    "sample_image": "assets/images/horses/toru-sample.webp",
+    "images": [
+      "assets/images/horses/toru-1.webp",
+      "assets/images/horses/toru-2.webp",
+      "assets/images/horses/toru-3.webp"
+    ],
+    "review": "needs_expert"
+  },
+  {
+    "id": "boz",
+    "name_ky": "Боз",
+    "name_ru": "серая",
+    "sample_image": "assets/images/horses/boz-sample.webp",
+    "images": [
+      "assets/images/horses/boz-1.webp",
+      "assets/images/horses/boz-2.webp",
+      "assets/images/horses/boz-3.webp"
+    ],
+    "review": "needs_expert"
+  },
+  {
+    "id": "chaar",
+    "name_ky": "Чаар",
+    "name_ru": "пегая",
+    "sample_image": "assets/images/horses/chaar-sample.webp",
+    "images": [
+      "assets/images/horses/chaar-1.webp",
+      "assets/images/horses/chaar-2.webp",
+      "assets/images/horses/chaar-3.webp"
+    ],
+    "review": "needs_expert"
+  }
+]

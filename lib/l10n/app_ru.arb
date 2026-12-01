@@ -1,0 +1,459 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Билерман",
+  "splashTagline": "Знания — основа твоей юрты",
+  "welcomeTitle": "Добро пожаловать!",
+  "welcomeSubtitle": "Что изучим сегодня?",
+  "nameLabel": "Ваше имя",
+  "avatarLabel": "Выберите аватар",
+  "languageLabel": "Тил / Язык",
+  "langKy": "Кыргызча",
+  "langRu": "Русский",
+  "start": "Начать",
+  "back": "Назад",
+  "greeting": "Салам, {name}!",
+  "greetingSubtitle": "Учимся сегодня",
+  "balanceSemantics": "Баланс: {n} чүкө",
+  "chukoLabel": "Чүкө",
+  "yurtCardTitle": "Твоя юрта",
+  "gameUnavailable": "Игра временно недоступна",
+  "ok": "Понятно",
+  "gameTuugandar": "Туугандар",
+  "gameTuugandarSubtitle": "Термины родства",
+  "gameJylkychy": "Жылкычы",
+  "gameJylkychySubtitle": "Масти лошадей",
+  "gameMalchy": "Малчы",
+  "gameMalchySubtitle": "Скот по возрасту",
+  "gameChechen": "Чечен",
+  "gameChechenSubtitle": "Пословицы и загадки",
+  "gameDastorkon": "Дасторкон",
+  "gameDastorkonSubtitle": "Традиция устукана",
+  "levelN": "Уровень {n}",
+  "hint": "Подсказка",
+  "hintSemantics": "Подсказка, цена {price} очков",
+  "hintUsed": "Подсказка использована",
+  "streak": "Серия {n}",
+  "multiplier": "×{value}",
+  "correctTitle": "Верно!",
+  "wrongTitle": "Неверно",
+  "timeoutTitle": "Время вышло",
+  "correctAnswer": "Верный ответ: {answer}",
+  "treeYou": "Сен",
+  "treeWho": "Ким?",
+  "newPart": "Новая часть юрты: {part}!",
+  "toHome": "На главную",
+  "playAgain": "Ещё раз",
+  "tabHome": "Главная",
+  "tabProfile": "Профиль",
+  "partKerege": "Кереге",
+  "partKeregeDesc": "решётчатые стены",
+  "partUuk": "Уук",
+  "partUukDesc": "жерди купола",
+  "partEshik": "Эшик",
+  "partEshikDesc": "дверь",
+  "partTuurduk": "Туурдук",
+  "partTuurdukDesc": "войлочное покрытие стен",
+  "partChiy": "Чий",
+  "partChiyDesc": "циновка из чия",
+  "partTunduk": "Түндүк",
+  "partTundukDesc": "венец купола",
+  "settingsTitle": "Настройки",
+  "soundTitle": "Звук",
+  "hapticsTitle": "Вибрация",
+  "simpleGraphicsTitle": "Упрощённая графика",
+  "simpleGraphicsSubtitle": "Необязательные анимации игры отключаются.",
+  "resetTitle": "Сбросить прогресс",
+  "resetSubtitle": "Уровни, юрта, ошибки и баланс очков будут обнулены.",
+  "resetConfirmTitle": "Сбросить прогресс?",
+  "resetConfirmBody": "Все уровни, части юрты, ошибки и баланс очков будут обнулены.",
+  "resetConfirm": "Сбросить прогресс",
+  "resetDone": "Прогресс сброшен",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "exitRoundTitle": "Выйти из раунда?",
+  "exitRoundBody": "Набранные очки и оплаченные подсказки сохранятся. Бонус уровня не начислится.",
+  "exitRound": "Выйти",
+  "stay": "Продолжить",
+  "avatarHorse": "Лошадь",
+  "avatarSheep": "Овца",
+  "avatarYurt": "Юрта",
+  "avatarBowl": "Пиала",
+  "avatarStar": "Звезда",
+  "loading": "Загрузка…",
+  "levelNoContent": "Недостаточно заданий",
+  "modeMakal": "Макал",
+  "modeTabyshmak": "Табышмак",
+  "saveFailed": "Ответ не сохранился. Проверьте, есть ли место на телефоне.",
+  "loadFailed": "Файлы приложения повреждены. Переустановите приложение.",
+  "dishBonus": "Блюдо роздано верно: +{n}",
+  "dishFailed": "Гости обиделись — блюдо не засчитано.",
+  "horseNotPlaced": "Не успел",
+  "dailyTitle": "Задание дня",
+  "dailyDone": "Задание на сегодня выполнено. Возвращайся завтра!",
+  "examTitle": "Финальное испытание",
+  "examNoContent": "Для испытания не хватает заданий 3-го уровня",
+  "continueRun": "Продолжить",
+  "personMale": "Мужчина",
+  "personFemale": "Женщина",
+  "findHint": "Выбери человека, затем «Проверить»",
+  "roleMale": "Ты — парень",
+  "roleFemale": "Ты — девушка",
+  "checkButton": "Проверить",
+  "buildTreeHint": "Перетащи термины на места на дереве или поставь тапом",
+  "catchFirst": "Сначала поймай касанием",
+  "guestArrived": "Пришёл гость: {name}",
+  "perfPrompt": "Игра идёт рывками. Включить упрощённую графику?",
+  "perfPromptAction": "Включить",
+  "findPrompt": "Где на дереве «{term}»?",
+  "welcomeNote": "Регистрация не нужна. Профиль хранится на этом устройстве.",
+  "nameError": "Введите имя",
+  "avatarTitle": "Аватар",
+  "gamesHeader": "Игры · {n, plural, one{{n} игра} few{{n} игры} many{{n} игр} other{{n} игры}}",
+  "levelsProgress": "Уровни: {passed} из {total}",
+  "partsOf": "{n} / {total} частей",
+  "partsCollected": "Собрано {n} из {total} частей",
+  "yurtNoteEmpty": "Начни собирать свою юрту!",
+  "yurtNoteEach": "Каждая игра — новая часть",
+  "yurtNoteFinal": "Түндүк — награда за финал",
+  "yurtNoteComplete": "Твоя юрта собрана!",
+  "tabProgress": "Прогресс",
+  "tabSettings": "Настройки",
+  "seriesCount": "{n} подряд",
+  "hintReasonLow": "Нужно {price, plural, one{{price} очко} few{{price} очка} many{{price} очков} other{{price} очка}}",
+  "hintReasonLimit": "{limit}/{limit} · Лимит исчерпан",
+  "hintReasonOption": "Один неверный вариант убран",
+  "hintSelectFirst": "Сначала выбери",
+  "hintsForbidden": "Без подсказок",
+  "chooseAnswer": "Выбери ответ",
+  "repeatProgress": "Повтор · {done}/{total} без подсказки",
+  "progressRepeat": "{i}/{n} · Повтор",
+  "progressCount": "{i}/{n}",
+  "timerSemantics": "Осталось {n} с",
+  "secondsShort": "{n} с",
+  "speedBonusOpen": "Быстро +{n}",
+  "speedBonusClosed": "+{n} закрыт",
+  "correctShort": "Верно",
+  "wrongShort": "Неверно",
+  "answerRemoved": "Убран",
+  "expertNote": "Пример · проверит эксперт",
+  "expertNoteSentence": "Пример — проверит эксперт.",
+  "gainAnswer": "За ответ +{n}",
+  "gainSpeed": "скорость +{n}",
+  "streakReset": "Серия сброшена",
+  "nextButton": "Дальше",
+  "roleTitle": "Твоя роль в раунде",
+  "roleGirl": "Девушка",
+  "roleBoy": "Парень",
+  "roleSelected": "Выбрано",
+  "roleChoose": "Выбери",
+  "firstPassBonus": "Первое прохождение: +{a} / +{b} / +{c}",
+  "passPreviousLevel": "Пройди предыдущий уровень",
+  "modeRoundInfo": "{n, plural, one{{n} задание} few{{n} задания} many{{n} заданий} other{{n} задания}} · проход {need}/{n}",
+  "levelButtonSemantics": "Уровень {n}, {state}",
+  "levelStatePassed": "пройден",
+  "levelStateOpen": "открыт",
+  "levelStateLocked": "закрыт",
+  "profileTitle": "Профиль",
+  "profileMotto": "Ещё один шаг к знаниям",
+  "editProfile": "Редактировать профиль",
+  "profileLocal": "Профиль хранится на этом устройстве. Регистрация не нужна.",
+  "progressTitle": "Прогресс",
+  "partStatusEarned": "Собрано",
+  "partStatusWaiting": "Впереди",
+  "partStatusFinal": "Финал",
+  "gamesResultsTitle": "Игры и лучшие результаты",
+  "reviewMistakes": "Повторить ошибки",
+  "mistakesScreenTitle": "Повторение",
+  "mistakesIntro": "Вопрос уйдёт из списка после двух верных ответов подряд без подсказки.",
+  "repeatChip": "Повтор",
+  "mistakesFooter": "До {n, plural, one{{n} вопроса} few{{n} вопросов} many{{n} вопросов} other{{n} вопросов}} вернутся в следующем раунде.",
+  "startReview": "Начать повторение",
+  "mistakeRemoved": "{term} убран из списка",
+  "mistakeRemovedNote": "{n}/{n} · Два верных ответа без подсказки",
+  "mistakesEmptyTitle": "Ошибок пока нет!",
+  "mistakesEmptyBody": "Продолжай учиться. Ошибки появятся здесь.",
+  "toGames": "К играм",
+  "rewardTitle": "Награда",
+  "newPartTitle": "Новая часть юрты!",
+  "rewardAllLevels": "Все три уровня пройдены",
+  "graphicsTitle": "Графика",
+  "graphicsOfferTitle": "Сделаем игру плавнее",
+  "graphicsOfferBody": "Отключим необязательные анимации. Задания, цвета и подсказки останутся.",
+  "graphicsOfferNote": "Выбор можно изменить в настройках.",
+  "graphicsEnable": "Включить",
+  "graphicsNotNow": "Не сейчас",
+  "graphicsEnabled": "Включено",
+  "backToGames": "Вернуться к играм",
+  "contentErrorTitle": "Игра временно недоступна",
+  "contentErrorBody": "Остальные игры работают. Выбери другую.",
+  "otherGames": "Другие игры",
+  "resultsTitle": "Результаты",
+  "levelPassedTitle": "Уровень пройден!",
+  "levelFailedTitle": "Попробуй ещё раз!",
+  "correctOfThreshold": "Верно {c}/{n} · Порог: {need}/{n}",
+  "rowAnswers": "За ответы",
+  "rowLevelBonus": "Бонус за уровень",
+  "rowBalance": "Баланс",
+  "rowHints": "Подсказки",
+  "nextLevelOpened": "Следующий уровень открыт.",
+  "needCorrect": "Для прохождения нужно {need, plural, one{{need} верный ответ} few{{need} верных ответа} many{{need} верных ответов} other{{need} верного ответа}}.",
+  "mistakesCard": "Ошибки",
+  "mistakesReturn": "Вернутся в следующих раундах.",
+  "noMistakesShort": "Ошибок нет",
+  "bonusAlreadyTaken": "Бонус уже получен. Повторно не начисляется.",
+  "modeFamilyTree": "Семейное дерево",
+  "modeFamilyReverse": "Обратный режим",
+  "modeFamilyBuild": "Собери дерево",
+  "modeHerdQuiz": "Возраст и название",
+  "modeHerdGrow": "Вырасти животное",
+  "modeHerdScale": "Возрастная шкала",
+  "modeSpeechMakal": "Дополнить пословицу",
+  "modeSpeechRiddle": "Загадка",
+  "modeSpeechAssemble": "Сборка пословицы",
+  "modeSpeechLines": "Загадка по строчкам",
+  "modeHorseSingle": "По одной лошади",
+  "modeHorseHerd": "Табун",
+  "modeHorseCatch": "Поймай лошадь",
+  "modeTableSingle": "По одному устукану",
+  "modeTableDish": "Всё блюдо",
+  "modeTableGuest": "Неожиданный гость",
+  "dailyHomeSubtitle": "{n, plural, one{{n} вопрос} few{{n} вопроса} many{{n} вопросов} other{{n} вопроса}} · за {n}/{n} +{reward}",
+  "dailyDoneToday": "На сегодня выполнено",
+  "finalOpenSubtitle": "{n, plural, one{{n} вопрос} few{{n} вопроса} many{{n} вопросов} other{{n} вопроса}} · L3 · порог {pass}/{n}",
+  "finalLockedSubtitle": "Собери {total} частей · {n}/{total}",
+  "rewardFinalNote": "Финал: не меньше {pass} из {n}",
+  "rowPieces": "За куски",
+  "rowPerfectDishes": "За идеальные блюда",
+  "treeYouRu": "ты",
+  "treeWhoRu": "Кто?",
+  "modeMakalRu": "Пословица",
+  "modeTabyshmakRu": "Загадка",
+  "riddleLineN": "{n}-я строка",
+  "riddleLineLater": "{n}-я строка · позже",
+  "riddleLinesNote": "Новая строка каждые {n} с",
+  "pointsShort": "{n, plural, one{{n} очко} few{{n} очка} many{{n} очков} other{{n} очка}}",
+  "malchyQuestion": "Как называют животное этого возраста?",
+  "horseReturned": "Вернулась · без штрафа",
+  "penRemoved": "Один загон убран",
+  "dragHintHorseShort": "Лошадь, затем загон",
+  "catchTitle": "Поймай и отведи в загон",
+  "horseTitle": "Отведи лошадь в загон",
+  "penSemantics": "Загон {term} · {ru}",
+  "horseSemantics": "Лошадь {n}. Выбери, затем загон.",
+  "herdCounts": "Табун {h}/{hn} · Лошадь {i}/{n}",
+  "penStatusHere": "Сюда",
+  "penStatusRemoved": "Убран",
+  "penStatusAccepted": "Принял",
+  "penStatusRejected": "Отказ",
+  "penStatusCorrect": "Верный",
+  "correctPen": "Верный загон: {name}",
+  "gainPoints": "+{n, plural, one{{n} очко} few{{n} очка} many{{n} очков} other{{n} очка}}",
+  "herdSummary": "Табун {i}/{n}",
+  "pieceReturned": "Вернулся · без штрафа",
+  "recipientRemoved": "Один получатель убран",
+  "dragHintTableShort": "Кусок, затем родственник",
+  "guestNew": "Новый: {name}",
+  "guestComing": "Гость придёт",
+  "dishCount": "Блюдо {i}/{n}",
+  "confirmShort": "Подтвердить",
+  "pieceSemantics": "Кусок {n} · {name}",
+  "tableAnswer": "Верный ответ: {piece} · {who}",
+  "dishFailedStatus": "Блюдо провалено · Уважение 0",
+  "dishPerfectStatus": "Идеально · +{bonus} · Уважение {respect}",
+  "dishPlainStatus": "За блюдо +0 · Уважение {respect}",
+  "dishSummaryTitleN": "Блюдо {i}/{n} · {ok}/{total}",
+  "pieceNotGiven": "Не роздан: блюдо провалено.",
+  "nextDish": "Следующее блюдо",
+  "respectN": "Уважение {n}",
+  "waitingGuest": "Ждём",
+  "guestNewShort": "Новый гость",
+  "guestWaitShort": "Ждём гостя",
+  "tableCentre": "Раздай",
+  "reassign": "Перераздай",
+  "exampleMark": "Пример *",
+  "assembleScalePrompt": "Расставь названия по возрасту",
+  "assembleScaleNote": "От младшего к старшему",
+  "assembleProverbPrompt": "Собери пословицу",
+  "assembleInstruction": "Плашка  /  место, или перетащи",
+  "assembleInstructionCompact": "Плашка, затем место · пример *",
+  "assembleSlot": "Место {n} · {label}",
+  "@assembleSlot": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "proverbSpeedNote": "+{points} быстрее {seconds} с",
+  "@proverbSpeedNote": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "gainPointsSpeed": "+{n, plural, one{{n} очко} few{{n} очка} many{{n} очков} other{{n} очка}} · +{speed} за скорость",
+  "@gainPointsSpeed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "speed": {
+        "type": "int"
+      }
+    }
+  },
+  "stepTitleDaily": "Бүгүн",
+  "stepTitleExam": "Финал",
+  "stepSubtitle": "{game} · L{level}",
+  "@stepSubtitle": {
+    "placeholders": {
+      "game": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "practicePrefix": "Тренировка",
+  "dailyGamesOne": "{n, plural, one{{n} игра} few{{n} игры} many{{n} игр} other{{n} игры}} · по одному вопросу",
+  "@dailyGamesOne": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyStreakDays": "{n, plural, one{{n} день} few{{n} дня} many{{n} дней} other{{n} дня}} подряд",
+  "@dailyStreakDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyRewardRule": "За {n}/{n} +{reward} · один раз в день",
+  "@dailyRewardRule": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "reward": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyLocalDate": "Местная дата: {date}",
+  "@dailyLocalDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyFirstRound": "Первый раунд: очки за ответы",
+  "dailyPracticeRule": "Повтор: тренировка без очков",
+  "dailyRewardHint": "Дойди до {n}/{n}, чтобы получить награду",
+  "@dailyRewardHint": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyRewardTaken": "Награда получена",
+  "dailyStreakSaved": "{n, plural, one{{n} день} few{{n} дня} many{{n} дней} other{{n} дня}} подряд · очки сохранены",
+  "@dailyStreakSaved": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyStreakPractice": "{n, plural, one{{n} день} few{{n} дня} many{{n} дней} other{{n} дня}} подряд · тренировка",
+  "@dailyStreakPractice": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "repeatButton": "Повторить",
+  "scoreThreshold": "{c}/{n} · Порог {need}/{n}",
+  "@scoreThreshold": {
+    "placeholders": {
+      "c": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      },
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "rowBonus": "Бонус",
+  "noMistakesPraise": "Отличная работа!",
+  "examLanding": "{n, plural, one{{n} вопрос} few{{n} вопроса} many{{n} вопросов} other{{n} вопроса}} · уровень {level} · без подсказок",
+  "@examLanding": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "examLockedTitle": "Собери {n} частей",
+  "@examLockedTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "examLockedBody": "Пройди все {levels} уровня каждой из {games} игр.",
+  "@examLockedBody": {
+    "placeholders": {
+      "games": {
+        "type": "int"
+      },
+      "levels": {
+        "type": "int"
+      }
+    }
+  },
+  "examOpenTitle": "Путь к түндүк открыт",
+  "examOpenThreshold": "Порог: {pass} из {n} верных",
+  "@examOpenThreshold": {
+    "placeholders": {
+      "pass": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "examStart": "Начать финал",
+  "examPassedTitle": "Испытание пройдено!",
+  "examFailedTitle": "Попробуй ещё раз!",
+  "newPartLine": "Новая часть: {part}",
+  "@newPartLine": {
+    "placeholders": {
+      "part": {
+        "type": "String"
+      }
+    }
+  },
+  "seeReward": "Посмотреть награду"
+}

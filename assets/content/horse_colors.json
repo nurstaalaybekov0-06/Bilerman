@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "ker",
+      "name_ky": "Кер",
+      "name_ru": "караковая",
+      "sample_image": "assets/images/horses/ker.webp",
+      "images": [
+        "assets/images/horses/ker.webp"
+      ],
+      "review": "needs_expert"
+    },
+    {
+      "id": "chabdar",
+      "name_ky": "Чабдар",
+      "name_ru": "игреневая",
+      "sample_image": "assets/images/horses/chabdar.webp",
+      "images": [
+        "assets/images/horses/chabdar.webp"
+      ],
+      "review": "needs_expert"
+    },
+    {
+      "id": "kuron",
+      "name_ky": "Күрөң",
+      "name_ru": "бурая",
+      "sample_image": "assets/images/horses/kuron.webp",
+      "images": [
+        "assets/images/horses/kuron.webp"
+      ],
+      "review": "needs_expert"
+    },
+    {
+      "id": "toru",
+      "name_ky": "Тору",
+      "name_ru": "гнедая",
+      "sample_image": "assets/images/horses/toru.webp",
+      "images": [
+        "assets/images/horses/toru.webp"
+      ],
+      "review": "needs_expert"
+    },
+    {
+      "id": "boz",
+      "name_ky": "Боз",
+      "name_ru": "сивая",
+      "sample_image": "assets/images/horses/boz.webp",
+      "images": [
+        "assets/images/horses/boz.webp"
+      ],
+      "review": "needs_expert"
+    },
+    {
+      "id": "chaar",
+      "name_ky": "Чаар",
+      "name_ru": "чубарая",
+      "sample_image": "assets/images/horses/chaar.webp",
+      "images": [
+        "assets/images/horses/chaar.webp"
+      ],
+      "review": "needs_expert"
+    }
+  ]
+}

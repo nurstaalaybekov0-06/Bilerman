@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "path": "assets/images/animals/echki.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/animals/jylky.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/animals/koy.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/animals/too.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/animals/uy.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/horses/boz.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/horses/chaar.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/horses/chabdar.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/horses/ker.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/horses/kuron.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/horses/toru.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/icons/horse.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/icons/sheep.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/icons/yurt.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/ata.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/bala.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/chong_ata.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/chong_ene.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/ene.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/kelin.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/kuyoo_bala.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/relatives/tayake.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/bash.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/daly.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/jambash.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/jotojilik.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/kabyrga.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/karjilik.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/kashkajilik.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/kuyruk.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/moyun.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/ustukans/tosh.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/yurt/boz_uy.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/worlds/family.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/worlds/feast.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/worlds/horses.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/worlds/jailoo.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/worlds/livestock.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/worlds/places.webp",
+      "placeholder": false
+    },
+    {
+      "path": "assets/images/worlds/paddock.webp",
+      "placeholder": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "chong_ata",
+      "name_ky": "Чоң ата",
+      "name_ru": "дедушка",
+      "avatar": "assets/images/relatives/chong_ata.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "chong_ene",
+      "name_ky": "Чоң эне",
+      "name_ru": "бабушка",
+      "avatar": "assets/images/relatives/chong_ene.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "ata",
+      "name_ky": "Ата",
+      "name_ru": "отец",
+      "avatar": "assets/images/relatives/ata.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "ene",
+      "name_ky": "Эне",
+      "name_ru": "мать",
+      "avatar": "assets/images/relatives/ene.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "tayake",
+      "name_ky": "Таяке",
+      "name_ru": "дядя по матери",
+      "avatar": "assets/images/relatives/tayake.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "kelin",
+      "name_ky": "Келин",
+      "name_ru": "невестка",
+      "avatar": "assets/images/relatives/kelin.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "kuyoo_bala",
+      "name_ky": "Күйөө бала",
+      "name_ru": "зять",
+      "avatar": "assets/images/relatives/kuyoo_bala.webp",
+      "review": "needs_expert"
+    },
+    {
+      "id": "bala",
+      "name_ky": "Бала",
+      "name_ru": "ребёнок",
+      "avatar": "assets/images/relatives/bala.webp",
+      "review": "needs_expert"
+    }
+  ]
+}

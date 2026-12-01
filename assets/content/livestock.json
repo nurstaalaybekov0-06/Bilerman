@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "jylky",
+      "name_ky": "Жылкы",
+      "name_ru": "Лошадь",
+      "stages": [
+        "jylky-kulun",
+        "jylky-tay",
+        "jylky-kunan",
+        "jylky-donon",
+        "jylky-aygyr"
+      ],
+      "ages": [
+        {
+          "id": "jylky-kulun",
+          "name_ky": "Кулун",
+          "name_ru": "жеребёнок",
+          "age_ky": "1 жашка чейин",
+          "age_ru": "до 1 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "jylky-tay",
+          "name_ky": "Тай",
+          "name_ru": "годовалый жеребёнок",
+          "age_ky": "1–2 жаш",
+          "age_ru": "1–2 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "jylky-kunan",
+          "name_ky": "Кунан",
+          "name_ru": "двухлетний жеребец",
+          "age_ky": "2–3 жаш, эркек",
+          "age_ru": "2–3 года, жеребчик",
+          "review": "needs_expert"
+        },
+        {
+          "id": "jylky-byshty",
+          "name_ky": "Бышты",
+          "name_ru": "двухлетняя кобылка",
+          "age_ky": "2–3 жаш, ургаачы",
+          "age_ru": "2–3 года, кобылка",
+          "review": "needs_expert"
+        },
+        {
+          "id": "jylky-donon",
+          "name_ky": "Дөнөн",
+          "name_ru": "трёхлетний жеребец",
+          "age_ky": "3–4 жаш, эркек",
+          "age_ru": "3–4 года, жеребец",
+          "review": "needs_expert"
+        },
+        {
+          "id": "jylky-baytal",
+          "name_ky": "Байтал",
+          "name_ru": "молодая кобыла",
+          "age_ky": "3–4 жаш, ургаачы",
+          "age_ru": "3–4 года, кобыла",
+          "review": "needs_expert"
+        },
+        {
+          "id": "jylky-bee",
+          "name_ky": "Бээ",
+          "name_ru": "кобыла",
+          "age_ky": "чоң, ургаачы",
+          "age_ru": "взрослая, кобыла",
+          "review": "needs_expert"
+        },
+        {
+          "id": "jylky-aygyr",
+          "name_ky": "Айгыр",
+          "name_ru": "жеребец-производитель",
+          "age_ky": "чоң, эркек",
+          "age_ru": "взрослый жеребец",
+          "review": "needs_expert"
+        }
+      ]
+    },
+    {
+      "id": "koy",
+      "name_ky": "Кой",
+      "name_ru": "Овца",
+      "stages": [
+        "koy-kozu",
+        "koy-shishek",
+        "koy-kochkor"
+      ],
+      "ages": [
+        {
+          "id": "koy-kozu",
+          "name_ky": "Козу",
+          "name_ru": "ягнёнок",
+          "age_ky": "1 жашка чейин",
+          "age_ru": "до 1 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "koy-tokto",
+          "name_ky": "Токту",
+          "name_ru": "ярочка",
+          "age_ky": "1–2 жаш, ургаачы",
+          "age_ru": "1–2 года, ярка",
+          "review": "needs_expert"
+        },
+        {
+          "id": "koy-shishek",
+          "name_ky": "Шишек",
+          "name_ru": "годовалый баранчик",
+          "age_ky": "1–2 жаш, эркек",
+          "age_ru": "1–2 года, баранчик",
+          "review": "needs_expert"
+        },
+        {
+          "id": "koy-kochkor",
+          "name_ky": "Кочкор",
+          "name_ru": "баран-производитель",
+          "age_ky": "чоң, эркек",
+          "age_ru": "взрослый баран",
+          "review": "needs_expert"
+        },
+        {
+          "id": "koy-saulyk",
+          "name_ky": "Саалык",
+          "name_ru": "овцематка",
+          "age_ky": "чоң, ургаачы",
+          "age_ru": "взрослая овца",
+          "review": "needs_expert"
+        }
+      ]
+    },
+    {
+      "id": "echki",
+      "name_ky": "Эчки",
+      "name_ru": "Коза",
+      "stages": [
+        "echki-ulak",
+        "echki-teke"
+      ],
+      "ages": [
+        {
+          "id": "echki-ulak",
+          "name_ky": "Улак",
+          "name_ru": "козлёнок",
+          "age_ky": "1 жашка чейин",
+          "age_ru": "до 1 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "echki-chebich",
+          "name_ky": "Чебич",
+          "name_ru": "годовалая козочка",
+          "age_ky": "1–2 жаш, ургаачы",
+          "age_ru": "1–2 года, козочка",
+          "review": "needs_expert"
+        },
+        {
+          "id": "echki-teke",
+          "name_ky": "Теке",
+          "name_ru": "козёл-производитель",
+          "age_ky": "чоң, эркек",
+          "age_ru": "взрослый козёл",
+          "review": "needs_expert"
+        },
+        {
+          "id": "echki-serke",
+          "name_ky": "Серке",
+          "name_ru": "кастрированный козёл",
+          "age_ky": "чоң, эркек (бычылган)",
+          "age_ru": "взрослый, кастрированный",
+          "review": "needs_expert"
+        }
+      ]
+    },
+    {
+      "id": "uy",
+      "name_ky": "Уй",
+      "name_ru": "Корова",
+      "stages": [
+        "uy-muzoo",
+        "uy-torpok",
+        "uy-bukachar",
+        "uy-buka"
+      ],
+      "ages": [
+        {
+          "id": "uy-muzoo",
+          "name_ky": "Музоо",
+          "name_ru": "телёнок",
+          "age_ky": "1 жашка чейин",
+          "age_ru": "до 1 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "uy-torpok",
+          "name_ky": "Торпок",
+          "name_ru": "годовалый бычок или тёлочка",
+          "age_ky": "1–2 жаш",
+          "age_ru": "1–2 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "uy-kunajyn",
+          "name_ky": "Кунажын",
+          "name_ru": "тёлка до первого отёла",
+          "age_ky": "2–3 жаш, ургаачы",
+          "age_ru": "2–3 года, тёлка",
+          "review": "needs_expert"
+        },
+        {
+          "id": "uy-bukachar",
+          "name_ky": "Букачар",
+          "name_ru": "молодой бычок",
+          "age_ky": "2–3 жаш, эркек",
+          "age_ru": "2–3 года, бычок",
+          "review": "needs_expert"
+        },
+        {
+          "id": "uy-buka",
+          "name_ky": "Бука",
+          "name_ru": "бык-производитель",
+          "age_ky": "чоң, эркек",
+          "age_ru": "взрослый бык",
+          "review": "needs_expert"
+        },
+        {
+          "id": "uy-ogyz",
+          "name_ky": "Өгүз",
+          "name_ru": "вол",
+          "age_ky": "чоң, эркек (бычылган)",
+          "age_ru": "взрослый, кастрированный",
+          "review": "needs_expert"
+        }
+      ]
+    },
+    {
+      "id": "too",
+      "name_ky": "Төө",
+      "name_ru": "Верблюд",
+      "stages": [
+        "too-boto",
+        "too-taylak",
+        "too-buura"
+      ],
+      "ages": [
+        {
+          "id": "too-boto",
+          "name_ky": "Бото",
+          "name_ru": "верблюжонок",
+          "age_ky": "1 жашка чейин",
+          "age_ru": "до 1 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "too-taylak",
+          "name_ky": "Тайлак",
+          "name_ru": "годовалый верблюжонок",
+          "age_ky": "1–2 жаш",
+          "age_ru": "1–2 года",
+          "review": "needs_expert"
+        },
+        {
+          "id": "too-ingen",
+          "name_ky": "Инген",
+          "name_ru": "верблюдица",
+          "age_ky": "чоң, ургаачы",
+          "age_ru": "взрослая верблюдица",
+          "review": "needs_expert"
+        },
+        {
+          "id": "too-buura",
+          "name_ky": "Буура",
+          "name_ru": "верблюд-производитель",
+          "age_ky": "чоң, эркек",
+          "age_ru": "взрослый самец",
+          "review": "needs_expert"
+        },
+        {
+          "id": "too-atan",
+          "name_ky": "Атан",
+          "name_ru": "кастрированный верблюд",
+          "age_ky": "чоң, эркек (бычылган)",
+          "age_ru": "взрослый, кастрированный",
+          "review": "needs_expert"
+        }
+      ]
+    }
+  ]
+}
